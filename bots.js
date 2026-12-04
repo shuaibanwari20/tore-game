@@ -215,8 +215,19 @@ function plan13(round, seat) {
   if (dead.length === hand.length) return cheapestGiveaway(dead);
   const captured = round.captured || [[], []];
   const myTeam = G.teamOf(seat);
-  if (G.tawanOf(captured[myTeam]) > G.tawanOf(captured[1 - myTeam])) return null;
-  return cheapestGiveaway(dead);
+  const capMine = G.tawanOf(captured[myTeam]);
+  const capTheirs = G.tawanOf(captured[1 - myTeam]);
+  if (capMine > capTheirs) return null;
+  // up142 — LEFTOVER-TAWAN LAW (owner order 2026-12-03): a declaration
+  // now puts the tawan of ALL unplayed cards on OUR team, so the
+  // captured-only balance is no longer the whole story. The leftover
+  // is exactly computable (the pool is TOTAL_TAWAN, the captured
+  // piles are public, and the lead card leaves our hand): declare
+  // voluntarily ONLY if we still end the round no-worse.
+  const card = cheapestGiveaway(dead);
+  const leftover = G.TOTAL_TAWAN - capMine - capTheirs - G.cardPoints(card);
+  if (capMine + leftover > capTheirs) return null;
+  return card;
 }
 
 /**
