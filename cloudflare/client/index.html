@@ -1631,303 +1631,6 @@ button:disabled {
   height: 26px;
   display: block;
 }
-.hm-bell {
-  width: 38px;
-  height: 38px;
-  margin: 0;
-  padding: 0;
-  flex: 0 0 auto;
-  position: relative;
-  background:
-    radial-gradient(
-      circle at 32% 28%,
-      rgba(255, 255, 255, .28),
-      rgba(96, 54, 176, .38) 72%);
-  border: 1.5px solid rgba(238, 201, 95, .8);
-  border-radius: 50%;
-  cursor: pointer;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 3px 8px rgba(20, 0, 30, .35);
-  font-size: 20px;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  filter: drop-shadow(0 3px 5px rgba(20, 0, 20, .55));
-}
-.hm-bell:active {
-  transform: scale(.93);
-}
-#bell-badge {
-  position: absolute;
-  top: -2px;
-  inset-inline-end: -2px;
-  min-width: 18px;
-  height: 18px;
-  padding: 0 4px;
-  border-radius: 999px;
-  background: #d92338;
-  color: #fff;
-  border: 1.5px solid #fff;
-  font-size: 11px;
-  font-weight: 800;
-  line-height: 15px;
-  text-align: center;
-  box-sizing: border-box;
-}
-#bell-badge.hidden {
-  display: none;
-}
-#ov-notifs .nt-panel {
-  background:
-    linear-gradient(
-      165deg,
-      rgba(62, 34, 110, .93),
-      rgba(28, 13, 56, .95));
-  border: 1px solid rgba(216, 180, 255, .38);
-  border-radius: 22px;
-  color: #fff;
-  text-align: start;
-  padding: 16px 14px 14px;
-  box-shadow: 0 18px 44px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .14);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-.nt-head {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-.nt-hbell {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  flex: 0 0 auto;
-  font-size: 20px;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background:
-    radial-gradient(
-      circle at 32% 28%,
-      rgba(255, 255, 255, .25),
-      rgba(96, 54, 176, .35) 72%);
-  border: 2px solid #eec95f;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, .4), inset 0 1px 0 rgba(255, 255, 255, .3);
-}
-#ov-notifs .nt-head h2 {
-  margin: 0;
-  flex: 1;
-  color: #fff;
-  font-size: 20px;
-}
-.nt-count {
-  min-width: 22px;
-  height: 22px;
-  padding: 0 6px;
-  border-radius: 999px;
-  flex: 0 0 auto;
-  background: #d92338;
-  color: #fff;
-  font-size: 12px;
-  font-weight: 800;
-  line-height: 22px;
-  text-align: center;
-  box-sizing: border-box;
-  box-shadow: 0 2px 8px rgba(217, 35, 56, .5);
-}
-.nt-count.hidden {
-  display: none;
-}
-.nt-x {
-  width: 32px;
-  height: 32px;
-  margin: 0;
-  padding: 0;
-  border-radius: 50%;
-  flex: 0 0 auto;
-  cursor: pointer;
-  background: rgba(255, 255, 255, .1);
-  border: 1px solid rgba(255, 255, 255, .28);
-  color: #fff;
-  font-size: 14px;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: none;
-}
-.nt-list {
-  max-height: 54vh;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 2px;
-}
-.nt-row {
-  position: relative;
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-  padding: 10px 12px;
-  padding-inline-end: 24px;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, .05);
-  border: 1px solid rgba(255, 255, 255, .09);
-}
-.nt-row.unread {
-  background: rgba(150, 104, 255, .17);
-  border-color: rgba(216, 180, 255, .4);
-}
-.nt-row.unread::after {
-  content: "";
-  position: absolute;
-  top: 12px;
-  inset-inline-end: 10px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #ffd75e;
-  box-shadow: 0 0 7px rgba(255, 215, 94, .9);
-}
-.nt-ic {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  flex: 0 0 auto;
-  font-size: 20px;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(255, 255, 255, .1);
-  border: 1px solid rgba(255, 255, 255, .16);
-}
-.nt-row.k-gift .nt-ic {
-  background:
-    linear-gradient(
-      160deg,
-      #ffe9a3,
-      #d9a92f);
-  border-color: #ffedb5;
-  box-shadow: 0 3px 10px rgba(238, 201, 95, .35);
-}
-.nt-row.k-freq .nt-ic {
-  background:
-    linear-gradient(
-      160deg,
-      #8b5cf6,
-      #6d28d9);
-  border-color: rgba(255, 255, 255, .25);
-}
-.nt-row.k-faccept .nt-ic {
-  background:
-    linear-gradient(
-      160deg,
-      #34d399,
-      #059669);
-  border-color: rgba(255, 255, 255, .25);
-}
-.nt-row.k-invite .nt-ic {
-  background:
-    linear-gradient(
-      160deg,
-      #60a5fa,
-      #2563eb);
-  border-color: rgba(255, 255, 255, .25);
-}
-.nt-row.k-clubann .nt-ic {
-  background:
-    linear-gradient(
-      160deg,
-      #fb923c,
-      #ea580c);
-  border-color: rgba(255, 255, 255, .25);
-}
-.nt-row.k-clubinvite .nt-ic {
-  background:
-    linear-gradient(
-      160deg,
-      #fbbf24,
-      #b45309);
-  border-color: rgba(255, 255, 255, .25);
-}
-.nt-main {
-  min-width: 0;
-  flex: 1;
-  padding-top: 2px;
-}
-.nt-txt {
-  font-size: 14.5px;
-  font-weight: 600;
-  line-height: 1.45;
-  color: #fff;
-}
-.nt-row:not(.unread) .nt-txt {
-  color: rgba(255, 255, 255, .78);
-}
-.nt-sub {
-  font-size: 12.5px;
-  color: rgba(255, 255, 255, .85);
-  line-height: 1.45;
-  margin-top: 2px;
-}
-.nt-time {
-  font-size: 11px;
-  color: rgba(226, 205, 255, .55);
-  margin-top: 3px;
-}
-#notif-list .fr-empty {
-  text-align: center;
-  color: rgba(255, 255, 255, .65);
-  font-size: 14px;
-  opacity: 1;
-  padding: 24px 10px 18px;
-  line-height: 1.5;
-}
-#notif-list .fr-empty::before {
-  content: "\2605";
-  color: #ffd75e;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 64px;
-  height: 64px;
-  margin: 0 auto 12px;
-  border-radius: 50%;
-  font-size: 30px;
-  background: rgba(255, 255, 255, .07);
-  border: 1px solid rgba(255, 255, 255, .15);
-}
-#ov-notifs #btn-notif-push {
-  width: 100%;
-  margin-top: 12px;
-  border-radius: 12px;
-  border: 0;
-  background:
-    linear-gradient(
-      180deg,
-      #ffe9a3,
-      #e9bd45);
-  color: #3a2403;
-  font-weight: 800;
-  box-shadow: 0 4px 14px rgba(238, 201, 95, .3);
-}
-#btn-notif-push.hidden {
-  display: none;
-}
-#ov-notifs .pf-btns {
-  margin-top: 12px;
-}
-#ov-notifs #btn-notif-close {
-  background: rgba(255, 255, 255, .08);
-  border: 1px solid rgba(255, 255, 255, .25);
-  color: #fff;
-  border-radius: 12px;
-  box-shadow: none;
-}
 .ad-card {
   background:
     linear-gradient(
@@ -12175,9 +11878,6 @@ button:disabled {
           <button type="button" class="hm-pill" id="btn-wallet-coins" aria-label="سکه"><svg class="coin-ic" aria-hidden="true"><use href="#coinSym"></use></svg> <b id="wallet-coins">–</b></button>
           <button type="button" class="hm-pill gem" id="btn-wallet-gems" aria-label="الماس"><svg class="gem-ic" aria-hidden="true"><use href="#gemSym"></use></svg> <b id="wallet-gems">–</b></button>
         </div>
-        <!-- feat5: notifications bell — the badge is the unread
-             count from the server inbox (s-init / s-notif). -->
-        <button class="hm-bell" id="btn-bell" aria-label="اعلان‌ها"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#ffe9a3" d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5S10.5 3.17 10.5 4v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg><span id="bell-badge" class="hidden"></span></button>
         <button class="hm-gear" id="btn-settings" aria-label="امادګي">
           <svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="gearG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cdbfe8"/></linearGradient></defs><path fill-rule="evenodd" fill="url(#gearG)" d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6a3.6 3.6 0 1 1 0-7.2 3.6 3.6 0 0 1 0 7.2z"/></svg>
         </button>
@@ -12264,7 +11964,7 @@ button:disabled {
     <div id="home-rules" class="hidden">
       <button class="hm-back" id="btn-rules-back">→ مینو ته وګرځه</button>
       <div class="cardbox legend" id="rules-body">
-      📜 <b>د لوبې قوانین (له تاوانه وتښته؛ څومره کم، هومره ښه):</b><br>هر ورق <span class="red">♥</span> <b>لال</b> = 1 تاوان (ټول 13)<br><b>غلام پشه</b> (J♣) = 5 تاوان · <b>ماتکه کالا</b> (Q♠) = 9 تاوان · <b>لس خښت</b> (10♦) = 3 تاوان<br>هر لاس 30 تاوان لري او په دې لوبه کې <b>نومرې نشته</b> — یوازې تاوان دی.<br>هغه ټیم چې <b>جمع شوی</b> تاوان (بانک) یې <b>210</b> ته ورسېږي، لوبه <b>بایلي</b> او بل ټیم ګټونکی دی.<br>⭐ <b>تکان:</b> که هغه خال پیل کړې چې بل هېڅوک یې نه لري → یوازې یو <b>سور ستوری (★)</b> ستا ټیم ته؛ تکان دې لاس ته هېڅ تاوان نه ورزیاتوي.<br>⭐ <b>ځنډېدلی تکان:</b> هغه ستوری یعنې د سیال ټیم له جمع شوي څخه د <b>30 تاوان</b> غوښتنه — کله چې د سیال جمع شوی <b>30</b> ته ورسېږي یا ترې تېر شي، 30 تاوان د هغه له بانکه کمېږي او د تکان لرونکي ټیم بانک ته ورځي؛ تر هغه وخته یوازې ستوری پاتې کېږي او هېڅ تاوان نه بدلېږي. که دواړه ټیمونه په یوه لاس کې تکان ورکړي، <b>تکانونه جوړه جوړه یو له بله خلاصېږي</b> او له منځه ځي — یوازې د یوه ټیم زیات تکان ستوری کېږي.<br>🙋 <b>«۱۳»:</b> پیل کوونکی هر وخت کولای شي مخکې له ورقې اچولو «۱۳» ووهي — لاس سمدلاسه پای ته رسېږي او تر هغه وخته نیول شوی تاوان په بانک کې جمع کېږي. که بل هېڅوک هغه رنګ نه لري، پاک «۱۳» دی او هېڅ نه کېږي؛ که یې لري، د هرې ورقې په بدل کې یو سور ستوری (د 30 تاوان دعوه) د اعلان کوونکي پر خپل ټیم راځي.<br>🏦 <b>په بانک کې جمع کول (لسي بندونه):</b> د هر لاس وروستی تاوان په بانک کې داسې جمع کېږي: 0 تر 9 → <b>0</b> · 10 تر 15 → <b>10</b> · 16 تر 20 → <b>20</b> · 21 تر 30 → <b>30</b>.<br>⚖️ <b>برابر 15-15:</b> هغه ټیم چې <b>ماتکه کالا</b> (Q♠) یې نیولې، <b>20</b> جمع کوي او بل ټیم <b>10</b>.
+      📜 <b>د لوبې قوانین (له تاوانه وتښته؛ څومره کم، هومره ښه):</b><br>هر ورق <span class="red">♥</span> <b>لال</b> = 1 تاوان (ټول 13)<br><b>غلام پشه</b> (J♣) = 5 تاوان · <b>ماتکه کالا</b> (Q♠) = 9 تاوان · <b>لس خښت</b> (10♦) = 3 تاوان<br>هر لاس 30 تاوان لري او په دې لوبه کې <b>نومرې نشته</b> — یوازې تاوان دی.<br>هغه ټیم چې <b>جمع شوی</b> تاوان (بانک) یې <b>210</b> ته ورسېږي، لوبه <b>بایلي</b> او بل ټیم ګټونکی دی.<br>⭐ <b>تکان:</b> که هغه خال پیل کړې چې بل هېڅوک یې نه لري → یوازې یو <b>سور ستوری (★)</b> ستا ټیم ته؛ تکان دې لاس ته هېڅ تاوان نه ورزیاتوي.<br>⭐ <b>ځنډېدلی تکان:</b> هغه ستوری یعنې د سیال ټیم له جمع شوي څخه د <b>30 تاوان</b> غوښتنه — کله چې د سیال جمع شوی <b>30</b> ته ورسېږي یا ترې تېر شي، 30 تاوان د هغه له بانکه کمېږي او د تکان لرونکي ټیم بانک ته ورځي؛ تر هغه وخته یوازې ستوری پاتې کېږي او هېڅ تاوان نه بدلېږي. که دواړه ټیمونه په یوه لاس کې تکان ورکړي، <b>تکانونه جوړه جوړه یو له بله خلاصېږي</b> او له منځه ځي — یوازې د یوه ټیم زیات تکان ستوری کېږي؛ که د سیال ټیم له پخوا پاتې ستوری ولري، زیات تکان لومړی هغه ادا کوي.<br>🙋 <b>«۱۳»:</b> پیل کوونکی هر وخت کولای شي مخکې له ورقې اچولو «۱۳» ووهي — لاس سمدلاسه پای ته رسېږي او تر هغه وخته نیول شوی تاوان په بانک کې جمع کېږي. که بل هېڅوک هغه رنګ نه لري، پاک «۱۳» دی او هېڅ نه کېږي؛ که یې لري، د هرې ورقې په بدل کې یو سور ستوری (د 30 تاوان دعوه) د اعلان کوونکي پر خپل ټیم راځي او د پاتې ورقو تاوان هم د اعلان کوونکي ټیم ته ورزیاتېږي.<br>🏦 <b>په بانک کې جمع کول (لسي بندونه):</b> د هر لاس وروستی تاوان په بانک کې داسې جمع کېږي: 0 تر 9 → <b>0</b> · 10 تر 15 → <b>10</b> · 16 تر 20 → <b>20</b> · 21 تر 30 → <b>30</b>.<br>⚖️ <b>برابر 15-15:</b> هغه ټیم چې <b>ماتکه کالا</b> (Q♠) یې نیولې، <b>20</b> جمع کوي او بل ټیم <b>10</b>.
       </div>
     </div>
   </section>
@@ -13562,6 +13262,7 @@ button:disabled {
       <div class="ovr-row" id="ov-tk-row"><span class="ovr-lbl" id="ovr-tk-lbl">تکان ⭐</span><b class="ovr-v ovr-stars" id="ov-tk-us">—</b><b class="ovr-v ovr-stars" id="ov-tk-them">—</b></div>
     </div>
     <div class="ovr-note" id="ov-cancel" style="display:none"></div>
+    <div class="ovr-note" id="ov-net" style="display:none"></div>
     <div class="ovr-note" id="ov-13" style="display:none"></div>
     <div class="ovr-note" id="ov-pend" style="display:none"></div>
     <div class="ovr-note" id="ov-exec" style="display:none"></div>
@@ -13612,23 +13313,6 @@ button:disabled {
 </div>
 
 <!-- ======== PROFILE POPUP ======== -->
-
-<!-- ======== NOTIFICATIONS POPUP (feat5, new-UI panel) ======== -->
-<div class="overlay" id="ov-notifs">
-  <div class="panel nt-panel">
-    <div class="nt-head">
-      <span class="nt-hbell" aria-hidden="true">🔔</span>
-      <h2 id="notif-title">اعلان‌ها</h2>
-      <span id="notif-count" class="nt-count hidden"></span>
-      <button type="button" id="btn-notif-x" class="nt-x" aria-label="بندول">✕</button>
-    </div>
-    <div class="nt-list" id="notif-list"></div>
-    <button type="button" id="btn-notif-push" class="hidden">فعال‌کردن اعلان‌های تلفن</button>
-    <div class="pf-btns">
-      <button type="button" id="btn-notif-close" class="ghost">بند کړه</button>
-    </div>
-  </div>
-</div>
 
 <!-- ======== MIC PERMISSION GUIDE (up110) ======== -->
 <div class="overlay" id="ov-micguide">
@@ -14344,7 +14028,7 @@ const STR = {
     homeFootA: "\u0685\u0644\u0648\u0631 \u06A9\u0633\u064A\u0632\u0647 \u0648\u0631\u0642 \u0644\u0648\u0628\u0647",
     homeFootB: "\u062F\u0648\u0647 \u067C\u06CC\u0645\u0647\u060C \u062F\u0648\u0647 \u067E\u0631 \u062F\u0648\u0647",
     rulesBack: "\u2192 \u0645\u06CC\u0646\u0648 \u062A\u0647 \u0648\u06AB\u0631\u0681\u0647",
-    rulesHtml: '\u{1F4DC} <b>\u062F \u0644\u0648\u0628\u06D0 \u0642\u0648\u0627\u0646\u06CC\u0646 (\u0644\u0647 \u062A\u0627\u0648\u0627\u0646\u0647 \u0648\u062A\u069A\u062A\u0647\u061B \u0685\u0648\u0645\u0631\u0647 \u06A9\u0645\u060C \u0647\u0648\u0645\u0631\u0647 \u069A\u0647):</b><br>\u0647\u0631 \u0648\u0631\u0642 <span class="red">\u2665</span> <b>\u0644\u0627\u0644</b> = 1 \u062A\u0627\u0648\u0627\u0646 (\u067C\u0648\u0644 13)<br><b>\u063A\u0644\u0627\u0645 \u067E\u0634\u0647</b> (J\u2663) = 5 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) = 9 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u0644\u0633 \u062E\u069A\u062A</b> (10\u2666) = 3 \u062A\u0627\u0648\u0627\u0646<br>\u0647\u0631 \u0644\u0627\u0633 30 \u062A\u0627\u0648\u0627\u0646 \u0644\u0631\u064A \u0627\u0648 \u067E\u0647 \u062F\u06D0 \u0644\u0648\u0628\u0647 \u06A9\u06D0 <b>\u0646\u0648\u0645\u0631\u06D0 \u0646\u0634\u062A\u0647</b> \u2014 \u06CC\u0648\u0627\u0632\u06D0 \u062A\u0627\u0648\u0627\u0646 \u062F\u06CC.<br>\u0647\u063A\u0647 \u067C\u06CC\u0645 \u0686\u06D0 <b>\u062C\u0645\u0639 \u0634\u0648\u06CC</b> \u062A\u0627\u0648\u0627\u0646 (\u0628\u0627\u0646\u06A9) \u06CC\u06D0 <b>210</b> \u062A\u0647 \u0648\u0631\u0633\u06D0\u0696\u064A\u060C \u0644\u0648\u0628\u0647 <b>\u0628\u0627\u06CC\u0644\u064A</b> \u0627\u0648 \u0628\u0644 \u067C\u06CC\u0645 \u06AB\u067C\u0648\u0646\u06A9\u06CC \u062F\u06CC.<br>\u2B50 <b>\u062A\u06A9\u0627\u0646:</b> \u06A9\u0647 \u0647\u063A\u0647 \u062E\u0627\u0644 \u067E\u06CC\u0644 \u06A9\u0693\u06D0 \u0686\u06D0 \u0628\u0644 \u0647\u06D0\u0685\u0648\u06A9 \u06CC\u06D0 \u0646\u0647 \u0644\u0631\u064A \u2192 \u06CC\u0648\u0627\u0632\u06D0 \u06CC\u0648 <b>\u0633\u0648\u0631 \u0633\u062A\u0648\u0631\u06CC (\u2605)</b> \u0633\u062A\u0627 \u067C\u06CC\u0645 \u062A\u0647\u061B \u062A\u06A9\u0627\u0646 \u062F\u06D0 \u0644\u0627\u0633 \u062A\u0647 \u0647\u06D0\u0685 \u062A\u0627\u0648\u0627\u0646 \u0646\u0647 \u0648\u0631\u0632\u06CC\u0627\u062A\u0648\u064A.<br>\u2B50 <b>\u0681\u0646\u0689\u06D0\u062F\u0644\u06CC \u062A\u06A9\u0627\u0646:</b> \u0647\u063A\u0647 \u0633\u062A\u0648\u0631\u06CC \u06CC\u0639\u0646\u06D0 \u062F \u0633\u06CC\u0627\u0644 \u067C\u06CC\u0645 \u0644\u0647 \u062C\u0645\u0639 \u0634\u0648\u064A \u0685\u062E\u0647 \u062F <b>30 \u062A\u0627\u0648\u0627\u0646</b> \u063A\u0648\u069A\u062A\u0646\u0647 \u2014 \u06A9\u0644\u0647 \u0686\u06D0 \u062F \u0633\u06CC\u0627\u0644 \u062C\u0645\u0639 \u0634\u0648\u06CC <b>30</b> \u062A\u0647 \u0648\u0631\u0633\u06D0\u0696\u064A \u06CC\u0627 \u062A\u0631\u06D0 \u062A\u06D0\u0631 \u0634\u064A\u060C 30 \u062A\u0627\u0648\u0627\u0646 \u062F \u0647\u063A\u0647 \u0644\u0647 \u0628\u0627\u0646\u06A9\u0647 \u06A9\u0645\u06D0\u0696\u064A \u0627\u0648 \u062F \u062A\u06A9\u0627\u0646 \u0644\u0631\u0648\u0646\u06A9\u064A \u067C\u06CC\u0645 \u0628\u0627\u0646\u06A9 \u062A\u0647 \u0648\u0631\u0681\u064A\u061B \u062A\u0631 \u0647\u063A\u0647 \u0648\u062E\u062A\u0647 \u06CC\u0648\u0627\u0632\u06D0 \u0633\u062A\u0648\u0631\u06CC \u067E\u0627\u062A\u06D0 \u06A9\u06D0\u0696\u064A \u0627\u0648 \u0647\u06D0\u0685 \u062A\u0627\u0648\u0627\u0646 \u0646\u0647 \u0628\u062F\u0644\u06D0\u0696\u064A. \u06A9\u0647 \u062F\u0648\u0627\u0693\u0647 \u067C\u06CC\u0645\u0648\u0646\u0647 \u067E\u0647 \u06CC\u0648\u0647 \u0644\u0627\u0633 \u06A9\u06D0 \u062A\u06A9\u0627\u0646 \u0648\u0631\u06A9\u0693\u064A\u060C <b>\u062A\u06A9\u0627\u0646\u0648\u0646\u0647 \u062C\u0648\u0693\u0647 \u062C\u0648\u0693\u0647 \u06CC\u0648 \u0644\u0647 \u0628\u0644\u0647 \u062E\u0644\u0627\u0635\u06D0\u0696\u064A</b> \u0627\u0648 \u0644\u0647 \u0645\u0646\u0681\u0647 \u0681\u064A \u2014 \u06CC\u0648\u0627\u0632\u06D0 \u062F \u06CC\u0648\u0647 \u067C\u06CC\u0645 \u0632\u06CC\u0627\u062A \u062A\u06A9\u0627\u0646 \u0633\u062A\u0648\u0631\u06CC \u06A9\u06D0\u0696\u064A.<br>\u{1F64B} <b>\xAB\u06F1\u06F3\xBB:</b> \u067E\u06CC\u0644 \u06A9\u0648\u0648\u0646\u06A9\u06CC \u0647\u0631 \u0648\u062E\u062A \u06A9\u0648\u0644\u0627\u06CC \u0634\u064A \u0645\u062E\u06A9\u06D0 \u0644\u0647 \u0648\u0631\u0642\u06D0 \u0627\u0686\u0648\u0644\u0648 \xAB\u06F1\u06F3\xBB \u0648\u0648\u0647\u064A \u2014 \u0644\u0627\u0633 \u0633\u0645\u062F\u0644\u0627\u0633\u0647 \u067E\u0627\u06CC \u062A\u0647 \u0631\u0633\u06D0\u0696\u064A \u0627\u0648 \u062A\u0631 \u0647\u063A\u0647 \u0648\u062E\u062A\u0647 \u0646\u06CC\u0648\u0644 \u0634\u0648\u06CC \u062A\u0627\u0648\u0627\u0646 \u067E\u0647 \u0628\u0627\u0646\u06A9 \u06A9\u06D0 \u062C\u0645\u0639 \u06A9\u06D0\u0696\u064A. \u06A9\u0647 \u0628\u0644 \u0647\u06D0\u0685\u0648\u06A9 \u0647\u063A\u0647 \u0631\u0646\u06AB \u0646\u0647 \u0644\u0631\u064A\u060C \u067E\u0627\u06A9 \xAB\u06F1\u06F3\xBB \u062F\u06CC \u0627\u0648 \u0647\u06D0\u0685 \u0646\u0647 \u06A9\u06D0\u0696\u064A\u061B \u06A9\u0647 \u06CC\u06D0 \u0644\u0631\u064A\u060C \u062F \u0647\u0631\u06D0 \u0648\u0631\u0642\u06D0 \u067E\u0647 \u0628\u062F\u0644 \u06A9\u06D0 \u06CC\u0648 \u0633\u0648\u0631 \u0633\u062A\u0648\u0631\u06CC (\u062F 30 \u062A\u0627\u0648\u0627\u0646 \u062F\u0639\u0648\u0647) \u062F \u0627\u0639\u0644\u0627\u0646 \u06A9\u0648\u0648\u0646\u06A9\u064A \u067E\u0631 \u062E\u067E\u0644 \u067C\u06CC\u0645 \u0631\u0627\u0681\u064A.<br>\u{1F3E6} <b>\u067E\u0647 \u0628\u0627\u0646\u06A9 \u06A9\u06D0 \u062C\u0645\u0639 \u06A9\u0648\u0644 (\u0644\u0633\u064A \u0628\u0646\u062F\u0648\u0646\u0647):</b> \u062F \u0647\u0631 \u0644\u0627\u0633 \u0648\u0631\u0648\u0633\u062A\u06CC \u062A\u0627\u0648\u0627\u0646 \u067E\u0647 \u0628\u0627\u0646\u06A9 \u06A9\u06D0 \u062F\u0627\u0633\u06D0 \u062C\u0645\u0639 \u06A9\u06D0\u0696\u064A: 0 \u062A\u0631 9 \u2192 <b>0</b> \xB7 10 \u062A\u0631 15 \u2192 <b>10</b> \xB7 16 \u062A\u0631 20 \u2192 <b>20</b> \xB7 21 \u062A\u0631 30 \u2192 <b>30</b>.<br>\u2696\uFE0F <b>\u0628\u0631\u0627\u0628\u0631 15-15:</b> \u0647\u063A\u0647 \u067C\u06CC\u0645 \u0686\u06D0 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) \u06CC\u06D0 \u0646\u06CC\u0648\u0644\u06D0\u060C <b>20</b> \u062C\u0645\u0639 \u06A9\u0648\u064A \u0627\u0648 \u0628\u0644 \u067C\u06CC\u0645 <b>10</b>.',
+    rulesHtml: '\u{1F4DC} <b>\u062F \u0644\u0648\u0628\u06D0 \u0642\u0648\u0627\u0646\u06CC\u0646 (\u0644\u0647 \u062A\u0627\u0648\u0627\u0646\u0647 \u0648\u062A\u069A\u062A\u0647\u061B \u0685\u0648\u0645\u0631\u0647 \u06A9\u0645\u060C \u0647\u0648\u0645\u0631\u0647 \u069A\u0647):</b><br>\u0647\u0631 \u0648\u0631\u0642 <span class="red">\u2665</span> <b>\u0644\u0627\u0644</b> = 1 \u062A\u0627\u0648\u0627\u0646 (\u067C\u0648\u0644 13)<br><b>\u063A\u0644\u0627\u0645 \u067E\u0634\u0647</b> (J\u2663) = 5 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) = 9 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u0644\u0633 \u062E\u069A\u062A</b> (10\u2666) = 3 \u062A\u0627\u0648\u0627\u0646<br>\u0647\u0631 \u0644\u0627\u0633 30 \u062A\u0627\u0648\u0627\u0646 \u0644\u0631\u064A \u0627\u0648 \u067E\u0647 \u062F\u06D0 \u0644\u0648\u0628\u0647 \u06A9\u06D0 <b>\u0646\u0648\u0645\u0631\u06D0 \u0646\u0634\u062A\u0647</b> \u2014 \u06CC\u0648\u0627\u0632\u06D0 \u062A\u0627\u0648\u0627\u0646 \u062F\u06CC.<br>\u0647\u063A\u0647 \u067C\u06CC\u0645 \u0686\u06D0 <b>\u062C\u0645\u0639 \u0634\u0648\u06CC</b> \u062A\u0627\u0648\u0627\u0646 (\u0628\u0627\u0646\u06A9) \u06CC\u06D0 <b>210</b> \u062A\u0647 \u0648\u0631\u0633\u06D0\u0696\u064A\u060C \u0644\u0648\u0628\u0647 <b>\u0628\u0627\u06CC\u0644\u064A</b> \u0627\u0648 \u0628\u0644 \u067C\u06CC\u0645 \u06AB\u067C\u0648\u0646\u06A9\u06CC \u062F\u06CC.<br>\u2B50 <b>\u062A\u06A9\u0627\u0646:</b> \u06A9\u0647 \u0647\u063A\u0647 \u062E\u0627\u0644 \u067E\u06CC\u0644 \u06A9\u0693\u06D0 \u0686\u06D0 \u0628\u0644 \u0647\u06D0\u0685\u0648\u06A9 \u06CC\u06D0 \u0646\u0647 \u0644\u0631\u064A \u2192 \u06CC\u0648\u0627\u0632\u06D0 \u06CC\u0648 <b>\u0633\u0648\u0631 \u0633\u062A\u0648\u0631\u06CC (\u2605)</b> \u0633\u062A\u0627 \u067C\u06CC\u0645 \u062A\u0647\u061B \u062A\u06A9\u0627\u0646 \u062F\u06D0 \u0644\u0627\u0633 \u062A\u0647 \u0647\u06D0\u0685 \u062A\u0627\u0648\u0627\u0646 \u0646\u0647 \u0648\u0631\u0632\u06CC\u0627\u062A\u0648\u064A.<br>\u2B50 <b>\u0681\u0646\u0689\u06D0\u062F\u0644\u06CC \u062A\u06A9\u0627\u0646:</b> \u0647\u063A\u0647 \u0633\u062A\u0648\u0631\u06CC \u06CC\u0639\u0646\u06D0 \u062F \u0633\u06CC\u0627\u0644 \u067C\u06CC\u0645 \u0644\u0647 \u062C\u0645\u0639 \u0634\u0648\u064A \u0685\u062E\u0647 \u062F <b>30 \u062A\u0627\u0648\u0627\u0646</b> \u063A\u0648\u069A\u062A\u0646\u0647 \u2014 \u06A9\u0644\u0647 \u0686\u06D0 \u062F \u0633\u06CC\u0627\u0644 \u062C\u0645\u0639 \u0634\u0648\u06CC <b>30</b> \u062A\u0647 \u0648\u0631\u0633\u06D0\u0696\u064A \u06CC\u0627 \u062A\u0631\u06D0 \u062A\u06D0\u0631 \u0634\u064A\u060C 30 \u062A\u0627\u0648\u0627\u0646 \u062F \u0647\u063A\u0647 \u0644\u0647 \u0628\u0627\u0646\u06A9\u0647 \u06A9\u0645\u06D0\u0696\u064A \u0627\u0648 \u062F \u062A\u06A9\u0627\u0646 \u0644\u0631\u0648\u0646\u06A9\u064A \u067C\u06CC\u0645 \u0628\u0627\u0646\u06A9 \u062A\u0647 \u0648\u0631\u0681\u064A\u061B \u062A\u0631 \u0647\u063A\u0647 \u0648\u062E\u062A\u0647 \u06CC\u0648\u0627\u0632\u06D0 \u0633\u062A\u0648\u0631\u06CC \u067E\u0627\u062A\u06D0 \u06A9\u06D0\u0696\u064A \u0627\u0648 \u0647\u06D0\u0685 \u062A\u0627\u0648\u0627\u0646 \u0646\u0647 \u0628\u062F\u0644\u06D0\u0696\u064A. \u06A9\u0647 \u062F\u0648\u0627\u0693\u0647 \u067C\u06CC\u0645\u0648\u0646\u0647 \u067E\u0647 \u06CC\u0648\u0647 \u0644\u0627\u0633 \u06A9\u06D0 \u062A\u06A9\u0627\u0646 \u0648\u0631\u06A9\u0693\u064A\u060C <b>\u062A\u06A9\u0627\u0646\u0648\u0646\u0647 \u062C\u0648\u0693\u0647 \u062C\u0648\u0693\u0647 \u06CC\u0648 \u0644\u0647 \u0628\u0644\u0647 \u062E\u0644\u0627\u0635\u06D0\u0696\u064A</b> \u0627\u0648 \u0644\u0647 \u0645\u0646\u0681\u0647 \u0681\u064A \u2014 \u06CC\u0648\u0627\u0632\u06D0 \u062F \u06CC\u0648\u0647 \u067C\u06CC\u0645 \u0632\u06CC\u0627\u062A \u062A\u06A9\u0627\u0646 \u0633\u062A\u0648\u0631\u06CC \u06A9\u06D0\u0696\u064A\u061B \u06A9\u0647 \u062F \u0633\u06CC\u0627\u0644 \u067C\u06CC\u0645 \u0644\u0647 \u067E\u062E\u0648\u0627 \u067E\u0627\u062A\u06D0 \u0633\u062A\u0648\u0631\u06CC \u0648\u0644\u0631\u064A\u060C \u0632\u06CC\u0627\u062A \u062A\u06A9\u0627\u0646 \u0644\u0648\u0645\u0693\u06CC \u0647\u063A\u0647 \u0627\u062F\u0627 \u06A9\u0648\u064A.<br>\u{1F64B} <b>\xAB\u06F1\u06F3\xBB:</b> \u067E\u06CC\u0644 \u06A9\u0648\u0648\u0646\u06A9\u06CC \u0647\u0631 \u0648\u062E\u062A \u06A9\u0648\u0644\u0627\u06CC \u0634\u064A \u0645\u062E\u06A9\u06D0 \u0644\u0647 \u0648\u0631\u0642\u06D0 \u0627\u0686\u0648\u0644\u0648 \xAB\u06F1\u06F3\xBB \u0648\u0648\u0647\u064A \u2014 \u0644\u0627\u0633 \u0633\u0645\u062F\u0644\u0627\u0633\u0647 \u067E\u0627\u06CC \u062A\u0647 \u0631\u0633\u06D0\u0696\u064A \u0627\u0648 \u062A\u0631 \u0647\u063A\u0647 \u0648\u062E\u062A\u0647 \u0646\u06CC\u0648\u0644 \u0634\u0648\u06CC \u062A\u0627\u0648\u0627\u0646 \u067E\u0647 \u0628\u0627\u0646\u06A9 \u06A9\u06D0 \u062C\u0645\u0639 \u06A9\u06D0\u0696\u064A. \u06A9\u0647 \u0628\u0644 \u0647\u06D0\u0685\u0648\u06A9 \u0647\u063A\u0647 \u0631\u0646\u06AB \u0646\u0647 \u0644\u0631\u064A\u060C \u067E\u0627\u06A9 \xAB\u06F1\u06F3\xBB \u062F\u06CC \u0627\u0648 \u0647\u06D0\u0685 \u0646\u0647 \u06A9\u06D0\u0696\u064A\u061B \u06A9\u0647 \u06CC\u06D0 \u0644\u0631\u064A\u060C \u062F \u0647\u0631\u06D0 \u0648\u0631\u0642\u06D0 \u067E\u0647 \u0628\u062F\u0644 \u06A9\u06D0 \u06CC\u0648 \u0633\u0648\u0631 \u0633\u062A\u0648\u0631\u06CC (\u062F 30 \u062A\u0627\u0648\u0627\u0646 \u062F\u0639\u0648\u0647) \u062F \u0627\u0639\u0644\u0627\u0646 \u06A9\u0648\u0648\u0646\u06A9\u064A \u067E\u0631 \u062E\u067E\u0644 \u067C\u06CC\u0645 \u0631\u0627\u0681\u064A \u0627\u0648 \u062F \u067E\u0627\u062A\u06D0 \u0648\u0631\u0642\u0648 \u062A\u0627\u0648\u0627\u0646 \u0647\u0645 \u062F \u0627\u0639\u0644\u0627\u0646 \u06A9\u0648\u0648\u0646\u06A9\u064A \u067C\u06CC\u0645 \u062A\u0647 \u0648\u0631\u0632\u06CC\u0627\u062A\u06D0\u0696\u064A.<br>\u{1F3E6} <b>\u067E\u0647 \u0628\u0627\u0646\u06A9 \u06A9\u06D0 \u062C\u0645\u0639 \u06A9\u0648\u0644 (\u0644\u0633\u064A \u0628\u0646\u062F\u0648\u0646\u0647):</b> \u062F \u0647\u0631 \u0644\u0627\u0633 \u0648\u0631\u0648\u0633\u062A\u06CC \u062A\u0627\u0648\u0627\u0646 \u067E\u0647 \u0628\u0627\u0646\u06A9 \u06A9\u06D0 \u062F\u0627\u0633\u06D0 \u062C\u0645\u0639 \u06A9\u06D0\u0696\u064A: 0 \u062A\u0631 9 \u2192 <b>0</b> \xB7 10 \u062A\u0631 15 \u2192 <b>10</b> \xB7 16 \u062A\u0631 20 \u2192 <b>20</b> \xB7 21 \u062A\u0631 30 \u2192 <b>30</b>.<br>\u2696\uFE0F <b>\u0628\u0631\u0627\u0628\u0631 15-15:</b> \u0647\u063A\u0647 \u067C\u06CC\u0645 \u0686\u06D0 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) \u06CC\u06D0 \u0646\u06CC\u0648\u0644\u06D0\u060C <b>20</b> \u062C\u0645\u0639 \u06A9\u0648\u064A \u0627\u0648 \u0628\u0644 \u067C\u06CC\u0645 <b>10</b>.',
     lobbyHint: "\u062F \u06A9\u0648\u067C\u06D0 \u06A9\u0648\u0689 \u2014 \u0645\u0644\u06AB\u0631\u0648 \u062A\u0647 \u06CC\u06D0 \u0648\u0648\u0627\u06CC\u0647",
     startGame: "\u0644\u0648\u0628\u0647 \u067E\u06CC\u0644 \u06A9\u0693\u0647",
     lobbyNoteHost: "\u06A9\u0644\u0647 \u0686\u06D0 \u0686\u0645\u062A\u0648 \u06CC\u06D0 \u067E\u06CC\u0644 \u06CC\u06D0 \u06A9\u0693\u0647 \u2014 \u062A\u0634 \u0681\u0627\u06CC\u0648\u0646\u0647 \u067E\u0647 \u0631\u0648\u0628\u0627\u062A\u0648\u0646\u0648 \u0689\u06A9\u06D0\u0696\u064A.",
@@ -14378,6 +14062,7 @@ const STR = {
     thir13wrong: (name, n) => "\u{1F64B} " + name + " \xAB\u06F1\u06F3\xBB \u0648\u0648\u0627\u0647\u0647 \u2014 \u0646\u0627\u0633\u0645 \u0648! " + n + " \u0633\u0648\u0631 \u0633\u062A\u0648\u0631\u064A \u062F \u0647\u063A\u0647 \u067E\u0631 \u067C\u06CC\u0645",
     sum13clean: (names) => "\u{1F64B} " + names + " \xAB\u06F1\u06F3\xBB \u0648\u0648\u0627\u0647\u0647 \u2014 \u067E\u0627\u06A9 \u0648! \u0644\u0627\u0633 \u067E\u0627\u06CC \u062A\u0647 \u0648\u0631\u0633\u06D0\u062F",
     sum13wrong: (names, n) => "\u{1F64B} " + names + " \xAB\u06F1\u06F3\xBB \u0648\u0648\u0627\u0647\u0647 \u2014 \u0646\u0627\u0633\u0645 \u0648! " + n + " \u0633\u0648\u0631 \u0633\u062A\u0648\u0631\u064A \u062F \u062F\u0648\u06CC \u067E\u0631 \u067C\u06CC\u0645 \u0631\u0627\u063A\u0644\u0644",
+    sum13left: (n, names) => "\u062F \u067E\u0627\u062A\u06D0 \u0648\u0631\u0642\u0648 \u062A\u0627\u0648\u0627\u0646 " + n + " \u0647\u0645 " + names + " \u067C\u06CC\u0645 \u062A\u0647 \u0627\u0636\u0627\u0641\u0647 \u0634\u0648",
     chatTitle: "\u06AB\u067E \u0634\u067E",
     chatAria: "\u067E\u06CC\u063A\u0627\u0645",
     micAria: "\u0645\u0627\u06CC\u06A9\u0631\u0648\u0641\u0648\u0646",
@@ -14433,6 +14118,7 @@ const STR = {
     offlineGameToast: "\u0622\u0641\u0644\u0627\u06CC\u0646 \u0644\u0648\u0628\u0647",
     cardsLoading: "\u06A9\u0627\u0631\u062A\u0648\u0646\u0647 \u0628\u0627\u0631\u06D0\u0696\u064A\u2026",
     cancelLine: (a, ca, b, cb, p) => "\u{1F91D} \u062A\u06A9\u0627\u0646\u0648\u0646\u0647 \u06CC\u0648 \u0644\u0647 \u0628\u0644\u0647 \u062E\u0644\u0627\u0635 \u0634\u0648\u0644: \u062F (" + a + ") \u067C\u06CC\u0645 " + ca + " \u062A\u06A9\u0627\u0646 \u0627\u0648 \u062F (" + b + ") \u067C\u06CC\u0645 " + cb + " \u062A\u06A9\u0627\u0646 \u2014 " + p + " \u062C\u0648\u0693\u06D0 \u0644\u0647 \u0645\u0646\u0681\u0647 \u0644\u0627\u0693\u06D0\u060C \u0646\u0647 \u0634\u0645\u06D0\u0631\u0644 \u06A9\u06D0\u0696\u064A",
+    netLine: (names, n) => "\u2B50 \u062A\u06A9\u0627\u0646 \u067E\u0647 \u062A\u06A9\u0627\u0646 \u0627\u062F\u0627 \u0634\u0648: \u062F (" + names + ") \u067C\u06CC\u0645 \u067E\u0647 \u062E\u067E\u0644 \u062A\u06A9\u0627\u0646 \u062F \u0633\u06CC\u0627\u0644 " + n + " \u067E\u0627\u062A\u06D0 \u0633\u062A\u0648\u0631\u064A \u0644\u0647 \u0645\u0646\u0681\u0647 \u06CC\u0648\u0648\u0693\u0644",
     pendLine: (names) => "\u062F (" + names + ") \u067C\u06CC\u0645 \u062A\u06A9\u0627\u0646 \u062F \u0631\u0627\u062A\u0644\u0648\u0646\u06A9\u0648 \u0644\u0627\u0633\u0648\u0646\u0648 \u0644\u067E\u0627\u0631\u0647 \u067E\u0627\u062A\u06D0 \u0634\u0648 \u2B50",
     execLine: (amount, victim, takan) => amount + " \u062A\u0627\u0648\u0627\u0646 \u062F (" + victim + ") \u0644\u0647 \u062C\u0645\u0639 \u0634\u0648\u064A \u0685\u062E\u0647 \u06A9\u0645 \u0634\u0648 \u0627\u0648 (" + takan + ") \u067C\u06CC\u0645 \u062A\u0647 \u0648\u0631\u06A9\u0693\u0644 \u0634\u0648",
     finalLine: (a, na, b, nb) => "\u062F (" + a + ") \u067C\u06CC\u0645: " + na + " \u2014 \u062F (" + b + ") \u067C\u06CC\u0645: " + nb,
@@ -14934,7 +14620,7 @@ const STR = {
     homeFootA: "\u0628\u0627\u0632\u06CC \u0648\u0631\u0642 \u0686\u0647\u0627\u0631 \u0646\u0641\u0631\u0647",
     homeFootB: "\u062F\u0648 \u062A\u06CC\u0645\u060C \u062F\u0648 \u0628\u0647 \u062F\u0648",
     rulesBack: "\u2192 \u0628\u0631\u06AF\u0634\u062A \u0628\u0647 \u0645\u0646\u0648",
-    rulesHtml: '\u{1F4DC} <b>\u0642\u0627\u0646\u0648\u0646 \u0628\u0627\u0632\u06CC (\u0627\u0632 \u062A\u0627\u0648\u0627\u0646 \u0641\u0631\u0627\u0631 \u06A9\u0646\u061B \u06A9\u0645\u062A\u0631 \u0628\u0647\u062A\u0631 \u0627\u0633\u062A):</b><br>\u0647\u0631 \u0648\u0631\u0642 <span class="red">\u2665</span> <b>\u0644\u0627\u0644</b> = 1 \u062A\u0627\u0648\u0627\u0646 (\u062C\u0645\u0639\u0627\u064B 13)<br><b>\u063A\u0644\u0627\u0645 \u067E\u0634\u0647</b> (J\u2663) = 5 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) = 9 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u062F\u0647 \u062E\u0634\u062A</b> (10\u2666) = 3 \u062A\u0627\u0648\u0627\u0646<br>\u0647\u0631 \u062F\u0633\u062A 30 \u062A\u0627\u0648\u0627\u0646 \u062F\u0627\u0631\u062F \u0648 \u062F\u0631 \u0627\u06CC\u0646 \u0628\u0627\u0632\u06CC <b>\u0627\u0645\u062A\u06CC\u0627\u0632 \u0646\u06CC\u0633\u062A</b> \u2014 \u0641\u0642\u0637 \u062A\u0627\u0648\u0627\u0646 \u0627\u0633\u062A.<br>\u062A\u06CC\u0645\u06CC \u06A9\u0647 \u062A\u0627\u0648\u0627\u0646\u0650 <b>\u062C\u0645\u0639\u200C\u0634\u062F\u0647\u200C\u0627\u0634</b> (\u0628\u0627\u0646\u06A9) \u0628\u0647 <b>210</b> \u0628\u0631\u0633\u062F\u060C \u0645\u0633\u0627\u0628\u0642\u0647 \u0631\u0627 <b>\u0645\u06CC\u200C\u0628\u0627\u0632\u062F</b> \u0648 \u062A\u06CC\u0645\u0650 \u062F\u06CC\u06AF\u0631 \u0628\u0631\u0646\u062F\u0647 \u0627\u0633\u062A.<br>\u2B50 <b>\u062A\u06A9\u0627\u0646:</b> \u062E\u0627\u0644\u06CC \u0631\u0627 \u0634\u0631\u0648\u0639 \u06A9\u0646\u06CC \u06A9\u0647 \u0647\u06CC\u0686\u200C\u06A9\u0633 \u0646\u062F\u0627\u0631\u062F \u2192 \u0641\u0642\u0637 \u06CC\u06A9 <b>\u0633\u062A\u0627\u0631\u0647\u0654 \u0642\u0631\u0645\u0632 (\u2605)</b> \u0628\u0631\u0627\u06CC \u062A\u06CC\u0645\u062A\u061B \u062A\u06A9\u0627\u0646 \u0647\u06CC\u0686 \u062A\u0627\u0648\u0627\u0646\u06CC \u0628\u0647 \u0627\u06CC\u0646 \u062F\u0633\u062A \u0627\u0636\u0627\u0641\u0647 \u0646\u0645\u06CC\u200C\u06A9\u0646\u062F.<br>\u2B50 <b>\u062A\u06A9\u0627\u0646 \u0645\u0639\u0644\u0642:</b> \u0622\u0646 \u0633\u062A\u0627\u0631\u0647 \u06CC\u0639\u0646\u06CC \u0637\u0644\u0628\u0650 <b>30 \u062A\u0627\u0648\u0627\u0646</b> \u0627\u0632 \u062C\u0645\u0639\u200C\u0634\u062F\u0647\u0654 \u062A\u06CC\u0645\u0650 \u062D\u0631\u06CC\u0641 \u2014 \u0647\u0631 \u0648\u0642\u062A \u062C\u0645\u0639\u200C\u0634\u062F\u0647\u0654 \u062D\u0631\u06CC\u0641 \u0628\u0647 <b>30</b> \u0628\u0631\u0633\u062F \u06CC\u0627 \u0627\u0632 \u0622\u0646 \u0628\u06AF\u0630\u0631\u062F\u060C 30 \u062A\u0627\u0648\u0627\u0646 \u0627\u0632 \u0628\u0627\u0646\u06A9 \u0627\u0648 \u06A9\u0645 \u0648 \u0628\u0647 \u0628\u0627\u0646\u06A9 \u062A\u06CC\u0645\u0650 \u062A\u06A9\u0627\u0646\u200C\u062F\u0627\u0631 \u062F\u0627\u062F\u0647 \u0645\u06CC\u200C\u0634\u0648\u062F\u061B \u062A\u0627 \u0622\u0646 \u0648\u0642\u062A \u0641\u0642\u0637 \u0633\u062A\u0627\u0631\u0647 \u0645\u06CC\u200C\u0645\u0627\u0646\u062F \u0648 \u0647\u06CC\u0686 \u067E\u0648\u0644\u06CC \u062C\u0627\u0628\u0647\u200C\u062C\u0627 \u0646\u0645\u06CC\u200C\u0634\u0648\u062F. \u0627\u06AF\u0631 \u0647\u0631 \u062F\u0648 \u062A\u06CC\u0645 \u062F\u0631 \u06CC\u06A9 \u062F\u0633\u062A \u062A\u06A9\u0627\u0646 \u0628\u062F\u0647\u0646\u062F\u060C <b>\u062A\u06A9\u0627\u0646\u200C\u0647\u0627 \u062C\u0641\u062A\u200C\u062C\u0641\u062A \u0628\u0627 \u0647\u0645 \u0627\u062F\u0627 \u0645\u06CC\u200C\u0634\u0648\u0646\u062F</b> \u0648 \u062D\u0630\u0641 \u0645\u06CC\u200C\u0634\u0648\u0646\u062F \u2014 \u0641\u0642\u0637 \u062A\u06A9\u0627\u0646\u0650 \u0627\u0636\u0627\u0641\u0647\u0654 \u06CC\u06A9 \u062A\u06CC\u0645 \u0633\u062A\u0627\u0631\u0647 \u0645\u06CC\u200C\u0634\u0648\u062F.<br>\u{1F64B} <b>\xAB\u06F1\u06F3\xBB:</b> \u0634\u0631\u0648\u0639\u200C\u06A9\u0646\u0646\u062F\u0647 \u0647\u0631 \u0648\u0642\u062A \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F \u067E\u06CC\u0634 \u0627\u0632 \u0627\u0646\u062F\u0627\u062E\u062A\u0646 \u0648\u0631\u0642 \xAB\u06F1\u06F3\xBB \u0628\u0632\u0646\u062F \u2014 \u062F\u0633\u062A \u0641\u0648\u0631\u0627\u064B \u062A\u0645\u0627\u0645 \u0645\u06CC\u200C\u0634\u0648\u062F \u0648 \u062A\u0627\u0648\u0627\u0646\u0650 \u062A\u0627 \u0622\u0646 \u0644\u062D\u0638\u0647 \u06AF\u0631\u0641\u062A\u0647\u200C\u0634\u062F\u0647 \u062F\u0631 \u0628\u0627\u0646\u06A9 \u062C\u0645\u0639 \u0645\u06CC\u200C\u0634\u0648\u062F. \u0627\u06AF\u0631 \u0647\u06CC\u0686\u200C\u06A9\u0633 \u062F\u06CC\u06AF\u0631\u06CC \u0622\u0646 \u0631\u0646\u06AF \u0631\u0627 \u0646\u062F\u0627\u0631\u062F\u060C \xAB\u06F1\u06F3\xBB \u067E\u0627\u06A9 \u0627\u0633\u062A \u0648 \u0647\u06CC\u0686 \u0627\u062A\u0641\u0627\u0642\u06CC \u0646\u0645\u06CC\u200C\u0627\u0641\u062A\u062F\u061B \u0627\u06AF\u0631 \u062F\u0627\u0631\u0646\u062F\u060C \u0628\u0647 \u0627\u0632\u0627\u06CC \u0647\u0631 \u0648\u0631\u0642 \u06CC\u06A9 \u0633\u062A\u0627\u0631\u0647\u0654 \u0642\u0631\u0645\u0632 (\u0637\u0644\u0628 \u06F3\u06F0 \u062A\u0627\u0648\u0627\u0646) \u0639\u0644\u06CC\u0647 \u062A\u06CC\u0645\u0650 \u062E\u0648\u062F\u0650 \u0627\u0639\u0644\u0627\u0645\u200C\u06A9\u0646\u0646\u062F\u0647 \u0645\u06CC\u200C\u0622\u06CC\u062F.<br>\u{1F3E6} <b>\u062C\u0645\u0639\u200C\u0634\u062F\u0646 \u062F\u0631 \u0628\u0627\u0646\u06A9 (\u0628\u0646\u062F\u0647\u0627\u06CC \u062F\u0647\u200C\u062A\u0627\u06CC\u06CC):</b> \u062A\u0627\u0648\u0627\u0646\u0650 \u0646\u0647\u0627\u06CC\u06CC \u0647\u0631 \u062F\u0633\u062A \u0627\u06CC\u0646\u200C\u0637\u0648\u0631 \u062F\u0631 \u0628\u0627\u0646\u06A9\u062A \u062C\u0645\u0639 \u0645\u06CC\u200C\u0634\u0648\u062F: 0 \u062A\u0627 9 \u2192 <b>0</b> \xB7 10 \u062A\u0627 15 \u2192 <b>10</b> \xB7 16 \u062A\u0627 20 \u2192 <b>20</b> \xB7 21 \u062A\u0627 30 \u2192 <b>30</b>.<br>\u2696\uFE0F <b>\u0645\u0633\u0627\u0648\u06CC 15-15:</b> \u062A\u06CC\u0645\u06CC \u06A9\u0647 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) \u0631\u0627 \u06AF\u0631\u0641\u062A\u0647\u060C <b>20</b> \u062C\u0645\u0639 \u0645\u06CC\u200C\u06A9\u0646\u062F \u0648 \u062A\u06CC\u0645\u0650 \u062F\u06CC\u06AF\u0631 <b>10</b>.',
+    rulesHtml: '\u{1F4DC} <b>\u0642\u0627\u0646\u0648\u0646 \u0628\u0627\u0632\u06CC (\u0627\u0632 \u062A\u0627\u0648\u0627\u0646 \u0641\u0631\u0627\u0631 \u06A9\u0646\u061B \u06A9\u0645\u062A\u0631 \u0628\u0647\u062A\u0631 \u0627\u0633\u062A):</b><br>\u0647\u0631 \u0648\u0631\u0642 <span class="red">\u2665</span> <b>\u0644\u0627\u0644</b> = 1 \u062A\u0627\u0648\u0627\u0646 (\u062C\u0645\u0639\u0627\u064B 13)<br><b>\u063A\u0644\u0627\u0645 \u067E\u0634\u0647</b> (J\u2663) = 5 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) = 9 \u062A\u0627\u0648\u0627\u0646 \xB7 <b>\u062F\u0647 \u062E\u0634\u062A</b> (10\u2666) = 3 \u062A\u0627\u0648\u0627\u0646<br>\u0647\u0631 \u062F\u0633\u062A 30 \u062A\u0627\u0648\u0627\u0646 \u062F\u0627\u0631\u062F \u0648 \u062F\u0631 \u0627\u06CC\u0646 \u0628\u0627\u0632\u06CC <b>\u0627\u0645\u062A\u06CC\u0627\u0632 \u0646\u06CC\u0633\u062A</b> \u2014 \u0641\u0642\u0637 \u062A\u0627\u0648\u0627\u0646 \u0627\u0633\u062A.<br>\u062A\u06CC\u0645\u06CC \u06A9\u0647 \u062A\u0627\u0648\u0627\u0646\u0650 <b>\u062C\u0645\u0639\u200C\u0634\u062F\u0647\u200C\u0627\u0634</b> (\u0628\u0627\u0646\u06A9) \u0628\u0647 <b>210</b> \u0628\u0631\u0633\u062F\u060C \u0645\u0633\u0627\u0628\u0642\u0647 \u0631\u0627 <b>\u0645\u06CC\u200C\u0628\u0627\u0632\u062F</b> \u0648 \u062A\u06CC\u0645\u0650 \u062F\u06CC\u06AF\u0631 \u0628\u0631\u0646\u062F\u0647 \u0627\u0633\u062A.<br>\u2B50 <b>\u062A\u06A9\u0627\u0646:</b> \u062E\u0627\u0644\u06CC \u0631\u0627 \u0634\u0631\u0648\u0639 \u06A9\u0646\u06CC \u06A9\u0647 \u0647\u06CC\u0686\u200C\u06A9\u0633 \u0646\u062F\u0627\u0631\u062F \u2192 \u0641\u0642\u0637 \u06CC\u06A9 <b>\u0633\u062A\u0627\u0631\u0647\u0654 \u0642\u0631\u0645\u0632 (\u2605)</b> \u0628\u0631\u0627\u06CC \u062A\u06CC\u0645\u062A\u061B \u062A\u06A9\u0627\u0646 \u0647\u06CC\u0686 \u062A\u0627\u0648\u0627\u0646\u06CC \u0628\u0647 \u0627\u06CC\u0646 \u062F\u0633\u062A \u0627\u0636\u0627\u0641\u0647 \u0646\u0645\u06CC\u200C\u06A9\u0646\u062F.<br>\u2B50 <b>\u062A\u06A9\u0627\u0646 \u0645\u0639\u0644\u0642:</b> \u0622\u0646 \u0633\u062A\u0627\u0631\u0647 \u06CC\u0639\u0646\u06CC \u0637\u0644\u0628\u0650 <b>30 \u062A\u0627\u0648\u0627\u0646</b> \u0627\u0632 \u062C\u0645\u0639\u200C\u0634\u062F\u0647\u0654 \u062A\u06CC\u0645\u0650 \u062D\u0631\u06CC\u0641 \u2014 \u0647\u0631 \u0648\u0642\u062A \u062C\u0645\u0639\u200C\u0634\u062F\u0647\u0654 \u062D\u0631\u06CC\u0641 \u0628\u0647 <b>30</b> \u0628\u0631\u0633\u062F \u06CC\u0627 \u0627\u0632 \u0622\u0646 \u0628\u06AF\u0630\u0631\u062F\u060C 30 \u062A\u0627\u0648\u0627\u0646 \u0627\u0632 \u0628\u0627\u0646\u06A9 \u0627\u0648 \u06A9\u0645 \u0648 \u0628\u0647 \u0628\u0627\u0646\u06A9 \u062A\u06CC\u0645\u0650 \u062A\u06A9\u0627\u0646\u200C\u062F\u0627\u0631 \u062F\u0627\u062F\u0647 \u0645\u06CC\u200C\u0634\u0648\u062F\u061B \u062A\u0627 \u0622\u0646 \u0648\u0642\u062A \u0641\u0642\u0637 \u0633\u062A\u0627\u0631\u0647 \u0645\u06CC\u200C\u0645\u0627\u0646\u062F \u0648 \u0647\u06CC\u0686 \u067E\u0648\u0644\u06CC \u062C\u0627\u0628\u0647\u200C\u062C\u0627 \u0646\u0645\u06CC\u200C\u0634\u0648\u062F. \u0627\u06AF\u0631 \u0647\u0631 \u062F\u0648 \u062A\u06CC\u0645 \u062F\u0631 \u06CC\u06A9 \u062F\u0633\u062A \u062A\u06A9\u0627\u0646 \u0628\u062F\u0647\u0646\u062F\u060C <b>\u062A\u06A9\u0627\u0646\u200C\u0647\u0627 \u062C\u0641\u062A\u200C\u062C\u0641\u062A \u0628\u0627 \u0647\u0645 \u0627\u062F\u0627 \u0645\u06CC\u200C\u0634\u0648\u0646\u062F</b> \u0648 \u062D\u0630\u0641 \u0645\u06CC\u200C\u0634\u0648\u0646\u062F \u2014 \u0641\u0642\u0637 \u062A\u06A9\u0627\u0646\u0650 \u0627\u0636\u0627\u0641\u0647\u0654 \u06CC\u06A9 \u062A\u06CC\u0645 \u0633\u062A\u0627\u0631\u0647 \u0645\u06CC\u200C\u0634\u0648\u062F\u061B \u0627\u06AF\u0631 \u062A\u06CC\u0645\u0650 \u062D\u0631\u06CC\u0641 \u0627\u0632 \u0642\u0628\u0644 \u0633\u062A\u0627\u0631\u0647\u0654 \u0645\u0639\u0644\u0642\u06CC \u062F\u0627\u0634\u062A\u0647 \u0628\u0627\u0634\u062F\u060C \u062A\u06A9\u0627\u0646\u0650 \u0627\u0636\u0627\u0641\u0647 \u0627\u0648\u0644 \u0622\u0646 \u0631\u0627 \u0627\u062F\u0627 \u0645\u06CC\u200C\u06A9\u0646\u062F.<br>\u{1F64B} <b>\xAB\u06F1\u06F3\xBB:</b> \u0634\u0631\u0648\u0639\u200C\u06A9\u0646\u0646\u062F\u0647 \u0647\u0631 \u0648\u0642\u062A \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F \u067E\u06CC\u0634 \u0627\u0632 \u0627\u0646\u062F\u0627\u062E\u062A\u0646 \u0648\u0631\u0642 \xAB\u06F1\u06F3\xBB \u0628\u0632\u0646\u062F \u2014 \u062F\u0633\u062A \u0641\u0648\u0631\u0627\u064B \u062A\u0645\u0627\u0645 \u0645\u06CC\u200C\u0634\u0648\u062F \u0648 \u062A\u0627\u0648\u0627\u0646\u0650 \u062A\u0627 \u0622\u0646 \u0644\u062D\u0638\u0647 \u06AF\u0631\u0641\u062A\u0647\u200C\u0634\u062F\u0647 \u062F\u0631 \u0628\u0627\u0646\u06A9 \u062C\u0645\u0639 \u0645\u06CC\u200C\u0634\u0648\u062F. \u0627\u06AF\u0631 \u0647\u06CC\u0686\u200C\u06A9\u0633 \u062F\u06CC\u06AF\u0631\u06CC \u0622\u0646 \u0631\u0646\u06AF \u0631\u0627 \u0646\u062F\u0627\u0631\u062F\u060C \xAB\u06F1\u06F3\xBB \u067E\u0627\u06A9 \u0627\u0633\u062A \u0648 \u0647\u06CC\u0686 \u0627\u062A\u0641\u0627\u0642\u06CC \u0646\u0645\u06CC\u200C\u0627\u0641\u062A\u062F\u061B \u0627\u06AF\u0631 \u062F\u0627\u0631\u0646\u062F\u060C \u0628\u0647 \u0627\u0632\u0627\u06CC \u0647\u0631 \u0648\u0631\u0642 \u06CC\u06A9 \u0633\u062A\u0627\u0631\u0647\u0654 \u0642\u0631\u0645\u0632 (\u0637\u0644\u0628 \u06F3\u06F0 \u062A\u0627\u0648\u0627\u0646) \u0639\u0644\u06CC\u0647 \u062A\u06CC\u0645\u0650 \u062E\u0648\u062F\u0650 \u0627\u0639\u0644\u0627\u0645\u200C\u06A9\u0646\u0646\u062F\u0647 \u0645\u06CC\u200C\u0622\u06CC\u062F \u0648 \u062A\u0627\u0648\u0627\u0646\u0650 \u0648\u0631\u0642\u200C\u0647\u0627\u06CC \u0628\u0627\u0642\u06CC\u200C\u0645\u0627\u0646\u062F\u0647 \u0647\u0645 \u0628\u0647 \u062A\u06CC\u0645\u0650 \u0627\u0639\u0644\u0627\u0645\u200C\u06A9\u0646\u0646\u062F\u0647 \u0627\u0636\u0627\u0641\u0647 \u0645\u06CC\u200C\u0634\u0648\u062F.<br>\u{1F3E6} <b>\u062C\u0645\u0639\u200C\u0634\u062F\u0646 \u062F\u0631 \u0628\u0627\u0646\u06A9 (\u0628\u0646\u062F\u0647\u0627\u06CC \u062F\u0647\u200C\u062A\u0627\u06CC\u06CC):</b> \u062A\u0627\u0648\u0627\u0646\u0650 \u0646\u0647\u0627\u06CC\u06CC \u0647\u0631 \u062F\u0633\u062A \u0627\u06CC\u0646\u200C\u0637\u0648\u0631 \u062F\u0631 \u0628\u0627\u0646\u06A9\u062A \u062C\u0645\u0639 \u0645\u06CC\u200C\u0634\u0648\u062F: 0 \u062A\u0627 9 \u2192 <b>0</b> \xB7 10 \u062A\u0627 15 \u2192 <b>10</b> \xB7 16 \u062A\u0627 20 \u2192 <b>20</b> \xB7 21 \u062A\u0627 30 \u2192 <b>30</b>.<br>\u2696\uFE0F <b>\u0645\u0633\u0627\u0648\u06CC 15-15:</b> \u062A\u06CC\u0645\u06CC \u06A9\u0647 <b>\u0645\u0627\u062A\u06A9\u0647 \u06A9\u0627\u0644\u0627</b> (Q\u2660) \u0631\u0627 \u06AF\u0631\u0641\u062A\u0647\u060C <b>20</b> \u062C\u0645\u0639 \u0645\u06CC\u200C\u06A9\u0646\u062F \u0648 \u062A\u06CC\u0645\u0650 \u062F\u06CC\u06AF\u0631 <b>10</b>.',
     lobbyHint: "\u06A9\u062F \u0627\u062A\u0627\u0642 \u2014 \u0628\u0647 \u062F\u0648\u0633\u062A\u200C\u0647\u0627\u06CC\u062A \u0628\u06AF\u0648",
     startGame: "\u0634\u0631\u0648\u0639 \u0628\u0627\u0632\u06CC",
     lobbyNoteHost: "\u0647\u0631 \u0648\u0642\u062A \u0622\u0645\u0627\u062F\u0647 \u0628\u0648\u062F\u06CC \u0634\u0631\u0648\u0639 \u06A9\u0646 \u2014 \u062C\u0627\u06CC\u200C\u0647\u0627\u06CC \u062E\u0627\u0644\u06CC \u0628\u0627 \u0631\u0628\u0627\u062A \u067E\u0631 \u0645\u06CC\u200C\u0634\u0648\u062F.",
@@ -14968,6 +14654,7 @@ const STR = {
     thir13wrong: (name, n) => "\u{1F64B} " + name + " \xAB\u06F1\u06F3\xBB \u0632\u062F \u2014 \u0627\u0634\u062A\u0628\u0627\u0647 \u0628\u0648\u062F! " + n + " \u0633\u062A\u0627\u0631\u0647\u0654 \u0642\u0631\u0645\u0632 \u0639\u0644\u06CC\u0647 \u062A\u06CC\u0645\u0634",
     sum13clean: (names) => "\u{1F64B} " + names + " \xAB\u06F1\u06F3\xBB \u0632\u062F \u2014 \u067E\u0627\u06A9 \u0628\u0648\u062F! \u062F\u0633\u062A \u062A\u0645\u0627\u0645 \u0634\u062F",
     sum13wrong: (names, n) => "\u{1F64B} " + names + " \xAB\u06F1\u06F3\xBB \u0632\u062F \u2014 \u0627\u0634\u062A\u0628\u0627\u0647 \u0628\u0648\u062F! " + n + " \u0633\u062A\u0627\u0631\u0647\u0654 \u0642\u0631\u0645\u0632 \u0639\u0644\u06CC\u0647 \u062A\u06CC\u0645\u0634\u0627\u0646 \u0622\u0645\u062F",
+    sum13left: (n, names) => "\u062A\u0627\u0648\u0627\u0646 \u0648\u0631\u0642\u200C\u0647\u0627\u06CC \u0628\u0627\u0642\u06CC\u200C\u0645\u0627\u0646\u062F\u0647 " + n + " \u0647\u0645 \u0628\u0647 \u062A\u06CC\u0645 " + names + " \u0627\u0636\u0627\u0641\u0647 \u0634\u062F",
     chatTitle: "\u06AF\u0641\u062A\u200C\u0648\u06AF\u0648",
     chatAria: "\u067E\u06CC\u0627\u0645",
     micAria: "\u0645\u06CC\u06A9\u0631\u0648\u0641\u0648\u0646",
@@ -15023,6 +14710,7 @@ const STR = {
     offlineGameToast: "\u0628\u0627\u0632\u06CC \u0622\u0641\u0644\u0627\u06CC\u0646",
     cardsLoading: "\u06A9\u0627\u0631\u062A\u200C\u0647\u0627 \u062F\u0631 \u062D\u0627\u0644 \u0628\u0627\u0631\u06AF\u0630\u0627\u0631\u06CC\u2026",
     cancelLine: (a, ca, b, cb, p) => "\u{1F91D} \u062A\u06A9\u0627\u0646\u200C\u0647\u0627 \u0628\u0627 \u0647\u0645 \u0627\u062F\u0627 \u0634\u062F\u0646\u062F: \u062A\u06CC\u0645\u0650 (" + a + ") " + ca + " \u062A\u06A9\u0627\u0646 \u0648 \u062A\u06CC\u0645\u0650 (" + b + ") " + cb + " \u062A\u06A9\u0627\u0646 \u2014 " + p + " \u062C\u0641\u062A \u062D\u0630\u0641 \u0634\u062F\u060C \u0628\u062F\u0648\u0646 \u062D\u0633\u0627\u0628",
+    netLine: (names, n) => "\u2B50 \u062A\u06A9\u0627\u0646 \u0628\u0627 \u062A\u06A9\u0627\u0646 \u0627\u062F\u0627 \u0634\u062F: \u062A\u06CC\u0645\u0650 (" + names + ") \u0628\u0627 \u062A\u06A9\u0627\u0646\u0650 \u062E\u0648\u062F " + n + " \u0633\u062A\u0627\u0631\u0647\u0654 \u0645\u0639\u0644\u0642\u0650 \u062D\u0631\u06CC\u0641 \u0631\u0627 \u0627\u0632 \u0645\u06CC\u0627\u0646 \u0628\u0631\u062F",
     pendLine: (names) => "\u062A\u06A9\u0627\u0646\u0650 \u062A\u06CC\u0645\u0650 (" + names + ") \u0645\u0627\u0646\u062F \u0628\u0631\u0627\u06CC \u062F\u0633\u062A\u200C\u0647\u0627\u06CC \u0628\u0639\u062F \u2B50",
     execLine: (amount, victim, takan) => amount + " \u062A\u0627\u0648\u0627\u0646 \u0627\u0632 \u062C\u0645\u0639\u200C\u0634\u062F\u0647\u0654 \u062A\u06CC\u0645\u0650 (" + victim + ") \u06A9\u0645 \u0634\u062F \u0648 \u0628\u0647 \u062A\u06CC\u0645\u0650 (" + takan + ") \u062F\u0627\u062F\u0647 \u0634\u062F",
     finalLine: (a, na, b, nb) => "\u062A\u06CC\u0645\u0650 (" + a + "): " + na + " \u2014 \u062A\u06CC\u0645\u0650 (" + b + "): " + nb,
@@ -15524,7 +15212,7 @@ const STR = {
     homeFootA: "Four-player card game",
     homeFootB: "Two teams, two vs two",
     rulesBack: "\u2190 Back to menu",
-    rulesHtml: '\u{1F4DC} <b>Game rules (run from tawan; less is better):</b><br>Every <span class="red">\u2665</span> <b>heart</b> = 1 tawan (13 in total)<br><b>Jack of Clubs</b> (J\u2663) = 5 tawan \xB7 <b>Queen of Spades</b> (Q\u2660) = 9 tawan \xB7 <b>10 of Diamonds</b> (10\u2666) = 3 tawan<br>Each hand holds 30 tawan and there are <b>no points</b> in this game \u2014 only tawan.<br>The team whose <b>banked</b> tawan reaches <b>210</b> <b>loses</b> the match and the other team wins.<br>\u2B50 <b>Takan:</b> lead a suit nobody else holds \u2192 just one <b>red star (\u2605)</b> for your team; a takan adds no tawan to the hand.<br>\u2B50 <b>Pending takan:</b> that star is a claim of <b>30 tawan</b> from the rival team\u2019s bank \u2014 whenever the rivals\u2019 bank reaches <b>30</b> or more, 30 tawan moves from their bank to the takan team\u2019s bank; until then only the star stays and nothing moves. If both teams takan in one hand, <b>the takans cancel each other in pairs</b> and vanish \u2014 only one team\u2019s extra takan becomes a star.<br>\u{1F64B} <b>\u201C13\u201D:</b> the leader may call \u201C13\u201D before leading, at any time \u2014 the hand ends at once and the tawan captured so far banks as usual. If nobody else holds that suit, the call is clean and nothing happens; if they do, one red star (a claim of 30 tawan) lands on the CALLER\u2019S OWN team for every card of that suit the others hold.<br>\u{1F3E6} <b>Banking (bands of ten):</b> a hand\u2019s final tawan banks like this: 0 to 9 \u2192 <b>0</b> \xB7 10 to 15 \u2192 <b>10</b> \xB7 16 to 20 \u2192 <b>20</b> \xB7 21 to 30 \u2192 <b>30</b>.<br>\u2696\uFE0F <b>15-15 tie:</b> the team that took the <b>Queen of Spades</b> (Q\u2660) banks <b>20</b> and the other team <b>10</b>.',
+    rulesHtml: '\u{1F4DC} <b>Game rules (run from tawan; less is better):</b><br>Every <span class="red">\u2665</span> <b>heart</b> = 1 tawan (13 in total)<br><b>Jack of Clubs</b> (J\u2663) = 5 tawan \xB7 <b>Queen of Spades</b> (Q\u2660) = 9 tawan \xB7 <b>10 of Diamonds</b> (10\u2666) = 3 tawan<br>Each hand holds 30 tawan and there are <b>no points</b> in this game \u2014 only tawan.<br>The team whose <b>banked</b> tawan reaches <b>210</b> <b>loses</b> the match and the other team wins.<br>\u2B50 <b>Takan:</b> lead a suit nobody else holds \u2192 just one <b>red star (\u2605)</b> for your team; a takan adds no tawan to the hand.<br>\u2B50 <b>Pending takan:</b> that star is a claim of <b>30 tawan</b> from the rival team\u2019s bank \u2014 whenever the rivals\u2019 bank reaches <b>30</b> or more, 30 tawan moves from their bank to the takan team\u2019s bank; until then only the star stays and nothing moves. If both teams takan in one hand, <b>the takans cancel each other in pairs</b> and vanish \u2014 only one team\u2019s extra takan becomes a star; if the rival team already holds a pending star from before, the extra takan pays that star off first.<br>\u{1F64B} <b>\u201C13\u201D:</b> the leader may call \u201C13\u201D before leading, at any time \u2014 the hand ends at once and the tawan captured so far banks as usual. If nobody else holds that suit, the call is clean and nothing happens; if they do, one red star (a claim of 30 tawan) lands on the CALLER\u2019S OWN team for every card of that suit the others hold. The tawan of all cards still left unplayed is added to the calling team too.<br>\u{1F3E6} <b>Banking (bands of ten):</b> a hand\u2019s final tawan banks like this: 0 to 9 \u2192 <b>0</b> \xB7 10 to 15 \u2192 <b>10</b> \xB7 16 to 20 \u2192 <b>20</b> \xB7 21 to 30 \u2192 <b>30</b>.<br>\u2696\uFE0F <b>15-15 tie:</b> the team that took the <b>Queen of Spades</b> (Q\u2660) banks <b>20</b> and the other team <b>10</b>.',
     lobbyHint: "Room code \u2014 tell your friends",
     startGame: "Start Game",
     lobbyNoteHost: "Start whenever you are ready \u2014 empty seats fill with bots.",
@@ -15558,6 +15246,7 @@ const STR = {
     thir13wrong: (name, n) => "\u{1F64B} " + name + " called 13 \u2014 wrong! " + n + " red stars against their own team",
     sum13clean: (names) => "\u{1F64B} " + names + " called 13 \u2014 clean! The hand ended",
     sum13wrong: (names, n) => "\u{1F64B} " + names + " called 13 \u2014 wrong! " + n + " red stars landed on their own team",
+    sum13left: (n, names) => "leftover tawan " + n + " also went to the declaring team (" + names + ")",
     chatTitle: "Chat",
     chatAria: "Message",
     micAria: "Microphone",
@@ -15613,6 +15302,7 @@ const STR = {
     offlineGameToast: "Offline game",
     cardsLoading: "Loading cards\u2026",
     cancelLine: (a, ca, b, cb, p) => "\u{1F91D} Takans cancelled out: team (" + a + ") " + ca + " and team (" + b + ") " + cb + " \u2014 " + p + " pair(s) removed, no charge",
+    netLine: (names, n) => "\u2B50 Takan paid takan: team (" + names + ") used its takan to clear " + n + " of the rivals' pending star(s)",
     pendLine: (names) => "Team (" + names + ")\u2019s takan stays for later hands \u2B50",
     execLine: (amount, victim, takan) => amount + " tawan moved from team (" + victim + ")\u2019s bank to team (" + takan + ")",
     finalLine: (a, na, b, nb) => "Team (" + a + "): " + na + " \u2014 Team (" + b + "): " + nb,
@@ -16002,9 +15692,6 @@ function applyI18n() {
   set("#btn-rematch-accept", "rematchAccept");
   set("#btn-rematch-decline", "rematchDecline");
   set("#btn-pv2-watch", "watchBtn");
-  set("#notif-title", "notifTitle");
-  set("#btn-notif-close", "closeBtn");
-  set("#btn-notif-push", "notifPushBtn");
   set("#micg-title", "micGuideTitle");
   set("#micg-intro", "micGuideIntro");
   set("#micg-s1", "micGuideStep1");
@@ -16020,7 +15707,6 @@ function applyI18n() {
   set("#btn-ad-close", "closeBtn");
   set("#btn-ad-coins", "coinsLbl");
   set("#btn-ad-gems", "gemsLbl");
-  aria("#btn-bell", "notifTitle");
   set("#bp-title", "backSection");
   aria("#btn-back-edit", "backSection");
   aria("#btn-backpick-x", "closeBtn");
@@ -21338,23 +21024,6 @@ bindToggleRow("#row-set-chat", "chat", true, applyChatSetting);
 bindToggleRow("#row-set-music", "music", true, () => {
   if (window.TorePlayer) window.TorePlayer.onMasterToggle();
 });
-$("#btn-bell").onclick = () => {
-  connectSocial();
-  openNotifs();
-};
-$("#btn-notif-close").onclick = closeNotifs;
-$("#btn-notif-x").onclick = closeNotifs;
-$("#ov-notifs").addEventListener("click", (e) => {
-  if (e.target === e.currentTarget) closeNotifs();
-});
-$("#btn-notif-push").onclick = async () => {
-  try {
-    const p = await Notification.requestPermission();
-    if (p === "granted") await subscribePush();
-  } catch (e) {
-  }
-  renderNotifs();
-};
 $("#btn-settings").onclick = openSettings;
 $("#btn-settings-close").onclick = closeSettings;
 $("#ov-settings").addEventListener("click", (e) => {
@@ -22794,16 +22463,10 @@ function onSocialMsg(m) {
     if (Array.isArray(m.badges)) myBadgesCache = m.badges;
     if (m.event !== void 0) setSocialEvent(m.event);
     if (m.refs) setRefs(m.refs);
-    if (m.notifs) {
-      notifList = m.notifs;
-      notifUnread = m.notifUnread || 0;
-      paintNotifBadge();
-    }
     if (!syncPullDone) {
       syncPullDone = true;
       socialSend({ type: "s-profile-pull" });
     }
-    maybeSubscribePush();
     applySocialLists(m);
   } else if (m.type === "s-wallet") {
     setWallet(m.wallet);
@@ -22853,19 +22516,6 @@ function onSocialMsg(m) {
     renderTourneyEntry();
   } else if (m.type === "s-watch-state") {
     if (m.code) spectateGame(m.code);
-  } else if (m.type === "s-notif") {
-    if (m.notif && !notifList.some((n) => n.nid === m.notif.nid)) {
-      notifList.unshift(m.notif);
-      if (notifList.length > 30) notifList.length = 30;
-    }
-    notifUnread = typeof m.unread === "number" ? m.unread : notifUnread + 1;
-    paintNotifBadge();
-    if ($("#ov-notifs").classList.contains("show")) renderNotifs();
-  } else if (m.type === "s-notifs") {
-    notifList = m.list || [];
-    notifUnread = m.unread || 0;
-    paintNotifBadge();
-    if ($("#ov-notifs").classList.contains("show")) renderNotifs();
   } else if (m.type === "s-profile-data") {
     syncReady = true;
     applyServerSync(m);
@@ -27280,10 +26930,18 @@ function render(st) {
         faNum(cancelled)
       );
     }
+    const netted = r.claimsNetted || [0, 0];
+    const netT = netted[0] > 0 ? 0 : netted[1] > 0 ? 1 : -1;
+    $("#ov-net").style.display = netT >= 0 ? "" : "none";
+    if (netT >= 0) {
+      $("#ov-net").textContent = T("netLine", teamNames(netT), faNum(netted[netT]));
+    }
     const th13 = r.thirteen || null;
     $("#ov-13").style.display = th13 ? "" : "none";
     if (th13) {
-      $("#ov-13").textContent = th13.count > 0 ? T("sum13wrong", teamNames(th13.team), faNum(th13.count)) : T("sum13clean", teamNames(th13.team));
+      let t13 = th13.count > 0 ? T("sum13wrong", teamNames(th13.team), faNum(th13.count)) : T("sum13clean", teamNames(th13.team));
+      if (r.leftoverTawan > 0) t13 += " \xB7 " + T("sum13left", faNum(r.leftoverTawan), teamNames(th13.team));
+      $("#ov-13").textContent = t13;
     }
     const created = r.claimsCreated || [0, 0];
     const executed = r.claimsExecuted || [0, 0];
@@ -27667,144 +27325,6 @@ function spectateGame(code) {
   gateFaces();
   connect(() => send({ type: "spectate", code, ...profilePayload() }));
 }
-let notifList = [];
-let notifUnread = 0;
-function paintNotifBadge() {
-  const b = $("#bell-badge");
-  if (!b) return;
-  b.textContent = faNum(notifUnread);
-  b.classList.toggle("hidden", !notifUnread);
-}
-function notifIcon(kind) {
-  return { freq: "\u{1F44B}", faccept: "\u2705", gift: "\u{1F381}", invite: "\u{1F3AE}", clubann: "\u{1F4E3}", clubinvite: "\u{1F3C6}", announce: "\u{1F4E3}" }[kind] || "\u{1F514}";
-}
-function notifText(n) {
-  const nm = n.name || T("playerName");
-  switch (n.kind) {
-    case "freq":
-      return T("nFreq", nm);
-    case "faccept":
-      return T("nFaccept", nm);
-    case "gift":
-      return T("nGift", nm, faNum(n.amount || 0));
-    case "invite":
-      return T("nInvite", nm);
-    case "clubann":
-      return T("nClubAnn", n.club || "");
-    case "clubinvite":
-      return T("nClubInvite", nm, n.club || "");
-    case "announce":
-      return "\u{1F4E3} \u0627\u0639\u0644\u0627\u0646 \u0645\u062F\u06CC\u0631\u06CC\u062A";
-    default:
-      return n.text || "";
-  }
-}
-function notifTime(ts) {
-  const d = new Date(ts || Date.now());
-  return d.toDateString() === (/* @__PURE__ */ new Date()).toDateString() ? d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) : d.toLocaleDateString([], { day: "numeric", month: "numeric" });
-}
-function renderNotifs() {
-  const box = $("#notif-list");
-  if (!box) return;
-  box.innerHTML = "";
-  const cnt = $("#notif-count");
-  if (cnt) {
-    const un = notifList.filter((n) => !n.read).length;
-    cnt.textContent = faNum(un);
-    cnt.classList.toggle("hidden", !un);
-  }
-  if (!notifList.length) box.appendChild(frEmpty(T("notifEmpty")));
-  notifList.forEach((n) => {
-    const row = document.createElement("div");
-    row.className = "nt-row k-" + (n.kind || "note") + (n.read ? "" : " unread");
-    const ic = document.createElement("span");
-    ic.className = "nt-ic";
-    ic.textContent = notifIcon(n.kind);
-    const main = document.createElement("div");
-    main.className = "nt-main";
-    const tx = document.createElement("div");
-    tx.className = "nt-txt";
-    tx.textContent = notifText(n);
-    main.appendChild(tx);
-    if ((n.kind === "clubann" || n.kind === "announce") && n.text) {
-      const sub = document.createElement("div");
-      sub.className = "nt-sub";
-      sub.textContent = n.text;
-      main.appendChild(sub);
-    }
-    const tm = document.createElement("div");
-    tm.className = "nt-time";
-    tm.textContent = notifTime(n.ts);
-    main.appendChild(tm);
-    row.appendChild(ic);
-    row.appendChild(main);
-    box.appendChild(row);
-  });
-  paintPushBtn();
-}
-function openNotifs() {
-  renderNotifs();
-  $("#ov-notifs").classList.add("show");
-  if (notifUnread) {
-    notifList.forEach((n) => {
-      n.read = true;
-    });
-    notifUnread = 0;
-    paintNotifBadge();
-    socialSend({ type: "s-notifs-read" });
-  }
-}
-function closeNotifs() {
-  $("#ov-notifs").classList.remove("show");
-}
-function pushSupported() {
-  try {
-    return !pwaIsIOS() && pwaStandalone() && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
-  } catch (e) {
-    return false;
-  }
-}
-function paintPushBtn() {
-  const b = $("#btn-notif-push");
-  if (!b) return;
-  let show2 = false;
-  try {
-    show2 = pushSupported() && Notification.permission === "default";
-  } catch (e) {
-  }
-  b.classList.toggle("hidden", !show2);
-}
-function urlB64ToUint8(s) {
-  const pad = "=".repeat((4 - s.length % 4) % 4);
-  const raw = atob((s + pad).replace(/-/g, "+").replace(/_/g, "/"));
-  const out = new Uint8Array(raw.length);
-  for (let i = 0; i < raw.length; i++) out[i] = raw.charCodeAt(i);
-  return out;
-}
-async function subscribePush() {
-  try {
-    const reg = await navigator.serviceWorker.ready;
-    let sub = await reg.pushManager.getSubscription();
-    if (!sub) {
-      const r = await fetch("/push-key");
-      if (!r.ok) return;
-      const j = await r.json();
-      if (!j || !j.key) return;
-      sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: urlB64ToUint8(j.key) });
-    }
-    if (sub) socialSend({ type: "s-push-sub", sub: sub.toJSON() });
-  } catch (e) {
-  }
-}
-let pushTried = false;
-function maybeSubscribePush() {
-  if (pushTried) return;
-  pushTried = true;
-  try {
-    if (pushSupported() && Notification.permission === "granted") subscribePush();
-  } catch (e) {
-  }
-}
 function requestWatch(p) {
   if (!p || !p.id) return;
   spectateReturn = !$("#scr-friends").classList.contains("hidden") ? "friends" : "home";
@@ -28135,11 +27655,25 @@ function renderLobbyClubPanel() {
     }
     finish() {
       const cardTawan = [tawanOf(this.captured[0]), tawanOf(this.captured[1])];
-      const qsTeam = this.captured[0].includes("QS") ? 0 : 1;
+      let qsTeam = this.captured[0].includes("QS") ? 0 : 1;
+      let leftoverTawan = 0;
+      let leftoverCards = 0;
+      if (this.thirteen) {
+        const rest = [];
+        for (const h of this.hands) rest.push(...h);
+        leftoverCards = rest.length;
+        leftoverTawan = tawanOf(rest);
+        if (leftoverTawan > 0) cardTawan[this.thirteen.team] += leftoverTawan;
+        if (rest.includes("QS")) qsTeam = this.thirteen.team;
+      }
       const s = scoreRound(cardTawan);
       this.result = {
         cardTawan,
-        // tawan from captured cards (sums to 30 in a full round; less when a «13» ended it early — the unplayed remainder is discarded)
+        // tawan per team: captured cards + (on a «13») the leftover tawan for the declaring team — sums to 30 minus the declaration lead's own tawan
+        leftoverTawan,
+        // up142: tawan from the unplayed cards given to the declaring team (0 unless a «13» ended the round)
+        leftoverCards,
+        // up142: how many cards were still unplayed when the round ended (0 in a full round)
         thirteen: this.thirteen ? { ...this.thirteen } : null,
         // up46: the resolved «13», or null
         takanCount: this.takanCount.slice(),
@@ -28162,6 +27696,7 @@ function renderLobbyClubPanel() {
       this.rng = rng;
       this.bankedTawan = [0, 0];
       this.pendingTakan = [0, 0];
+      this.pendingPenalty = [0, 0];
       this.botSeats = [false, false, false, false];
       this.roundNo = 0;
       this.history = [];
@@ -28195,12 +27730,24 @@ function renderLobbyClubPanel() {
         r.takanCount[0] - takanCancelled,
         r.takanCount[1] - takanCancelled
       ];
+      const claimsNetted = [0, 0];
+      for (const t of [0, 1]) {
+        if (!claimsCreated[t]) continue;
+        const o = 1 - t;
+        const payable = Math.max(0, (this.pendingTakan[o] || 0) - (this.pendingPenalty[o] || 0));
+        claimsNetted[t] = Math.min(claimsCreated[t], payable);
+        if (claimsNetted[t] > 0) {
+          this.pendingTakan[o] -= claimsNetted[t];
+          claimsCreated[t] -= claimsNetted[t];
+        }
+      }
       this.pendingTakan[0] += claimsCreated[0];
       this.pendingTakan[1] += claimsCreated[1];
       let thirteenPenalty = 0;
       if (r.thirteen && r.thirteen.count > 0) {
         thirteenPenalty = r.thirteen.count;
         this.pendingTakan[r.thirteen.team] += thirteenPenalty;
+        this.pendingPenalty[r.thirteen.team] += thirteenPenalty;
       }
       const claimsExecuted = [0, 0];
       for (const t of [0, 1]) {
@@ -28209,12 +27756,15 @@ function renderLobbyClubPanel() {
           this.bankedTawan[victim] -= TAKAN_CLAIM_AMOUNT;
           this.bankedTawan[t] += TAKAN_CLAIM_AMOUNT;
           this.pendingTakan[t]--;
+          if (this.pendingPenalty[t] > 0) this.pendingPenalty[t]--;
           claimsExecuted[t]++;
         }
       }
       this.history.push({
         roundNo: this.roundNo,
         cardTawan: r.cardTawan.slice(),
+        leftoverTawan: r.leftoverTawan || 0,
+        // up142: unplayed cards' tawan given to the declaring team on a «13» (0 otherwise)
         thirteen: r.thirteen ? { ...r.thirteen } : null,
         // up46: the resolved «13», or null
         thirteenPenalty,
@@ -28227,9 +27777,13 @@ function renderLobbyClubPanel() {
         // team that got the 15–15 Q♠ bank boost, or -1
         takanCancelled,
         // takans annihilated pairwise this round (تکان با تکان ادا شد)
+        claimsNetted,
+        // up143: of the OTHER team's pending takan stars, how many this team's surplus takans paid off
         claimsCreated,
         claimsExecuted,
         pendingTakan: this.pendingTakan.slice(),
+        pendingPenalty: this.pendingPenalty.slice(),
+        // up143: pending stars that are «13»-penalty stars (never netted)
         bankedTawan: this.bankedTawan.slice(),
         qsTeam: r.qsTeam
       });
@@ -28376,8 +27930,13 @@ window.ToreBots = (function() {
     if (dead.length === hand.length) return cheapestGiveaway(dead);
     const captured = round.captured || [[], []];
     const myTeam = G.teamOf(seat);
-    if (G.tawanOf(captured[myTeam]) > G.tawanOf(captured[1 - myTeam])) return null;
-    return cheapestGiveaway(dead);
+    const capMine = G.tawanOf(captured[myTeam]);
+    const capTheirs = G.tawanOf(captured[1 - myTeam]);
+    if (capMine > capTheirs) return null;
+    const card = cheapestGiveaway(dead);
+    const leftover = G.TOTAL_TAWAN - capMine - capTheirs - G.cardPoints(card);
+    if (capMine + leftover > capTheirs) return null;
+    return card;
   }
   function chooseCard(round, seat) {
     const legal = round.legalMovesFor(seat);
@@ -32534,11 +32093,25 @@ window.ToreBots = (function() {
     }
     finish() {
       const cardTawan = [tawanOf(this.captured[0]), tawanOf(this.captured[1])];
-      const qsTeam = this.captured[0].includes("QS") ? 0 : 1;
+      let qsTeam = this.captured[0].includes("QS") ? 0 : 1;
+      let leftoverTawan = 0;
+      let leftoverCards = 0;
+      if (this.thirteen) {
+        const rest = [];
+        for (const h of this.hands) rest.push(...h);
+        leftoverCards = rest.length;
+        leftoverTawan = tawanOf(rest);
+        if (leftoverTawan > 0) cardTawan[this.thirteen.team] += leftoverTawan;
+        if (rest.includes("QS")) qsTeam = this.thirteen.team;
+      }
       const s = scoreRound(cardTawan);
       this.result = {
         cardTawan,
-        // tawan from captured cards (sums to 30 in a full round; less when a «13» ended it early — the unplayed remainder is discarded)
+        // tawan per team: captured cards + (on a «13») the leftover tawan for the declaring team — sums to 30 minus the declaration lead's own tawan
+        leftoverTawan,
+        // up142: tawan from the unplayed cards given to the declaring team (0 unless a «13» ended the round)
+        leftoverCards,
+        // up142: how many cards were still unplayed when the round ended (0 in a full round)
         thirteen: this.thirteen ? { ...this.thirteen } : null,
         // up46: the resolved «13», or null
         takanCount: this.takanCount.slice(),
@@ -32561,6 +32134,7 @@ window.ToreBots = (function() {
       this.rng = rng;
       this.bankedTawan = [0, 0];
       this.pendingTakan = [0, 0];
+      this.pendingPenalty = [0, 0];
       this.botSeats = [false, false, false, false];
       this.roundNo = 0;
       this.history = [];
@@ -32594,12 +32168,24 @@ window.ToreBots = (function() {
         r.takanCount[0] - takanCancelled,
         r.takanCount[1] - takanCancelled
       ];
+      const claimsNetted = [0, 0];
+      for (const t of [0, 1]) {
+        if (!claimsCreated[t]) continue;
+        const o = 1 - t;
+        const payable = Math.max(0, (this.pendingTakan[o] || 0) - (this.pendingPenalty[o] || 0));
+        claimsNetted[t] = Math.min(claimsCreated[t], payable);
+        if (claimsNetted[t] > 0) {
+          this.pendingTakan[o] -= claimsNetted[t];
+          claimsCreated[t] -= claimsNetted[t];
+        }
+      }
       this.pendingTakan[0] += claimsCreated[0];
       this.pendingTakan[1] += claimsCreated[1];
       let thirteenPenalty = 0;
       if (r.thirteen && r.thirteen.count > 0) {
         thirteenPenalty = r.thirteen.count;
         this.pendingTakan[r.thirteen.team] += thirteenPenalty;
+        this.pendingPenalty[r.thirteen.team] += thirteenPenalty;
       }
       const claimsExecuted = [0, 0];
       for (const t of [0, 1]) {
@@ -32608,12 +32194,15 @@ window.ToreBots = (function() {
           this.bankedTawan[victim] -= TAKAN_CLAIM_AMOUNT;
           this.bankedTawan[t] += TAKAN_CLAIM_AMOUNT;
           this.pendingTakan[t]--;
+          if (this.pendingPenalty[t] > 0) this.pendingPenalty[t]--;
           claimsExecuted[t]++;
         }
       }
       this.history.push({
         roundNo: this.roundNo,
         cardTawan: r.cardTawan.slice(),
+        leftoverTawan: r.leftoverTawan || 0,
+        // up142: unplayed cards' tawan given to the declaring team on a «13» (0 otherwise)
         thirteen: r.thirteen ? { ...r.thirteen } : null,
         // up46: the resolved «13», or null
         thirteenPenalty,
@@ -32626,9 +32215,13 @@ window.ToreBots = (function() {
         // team that got the 15–15 Q♠ bank boost, or -1
         takanCancelled,
         // takans annihilated pairwise this round (تکان با تکان ادا شد)
+        claimsNetted,
+        // up143: of the OTHER team's pending takan stars, how many this team's surplus takans paid off
         claimsCreated,
         claimsExecuted,
         pendingTakan: this.pendingTakan.slice(),
+        pendingPenalty: this.pendingPenalty.slice(),
+        // up143: pending stars that are «13»-penalty stars (never netted)
         bankedTawan: this.bankedTawan.slice(),
         qsTeam: r.qsTeam
       });
@@ -32775,8 +32368,13 @@ window.ToreBots = (function() {
     if (dead.length === hand.length) return cheapestGiveaway(dead);
     const captured = round.captured || [[], []];
     const myTeam = G.teamOf(seat);
-    if (G.tawanOf(captured[myTeam]) > G.tawanOf(captured[1 - myTeam])) return null;
-    return cheapestGiveaway(dead);
+    const capMine = G.tawanOf(captured[myTeam]);
+    const capTheirs = G.tawanOf(captured[1 - myTeam]);
+    if (capMine > capTheirs) return null;
+    const card = cheapestGiveaway(dead);
+    const leftover = G.TOTAL_TAWAN - capMine - capTheirs - G.cardPoints(card);
+    if (capMine + leftover > capTheirs) return null;
+    return card;
   }
   function chooseCard(round, seat) {
     const legal = round.legalMovesFor(seat);
