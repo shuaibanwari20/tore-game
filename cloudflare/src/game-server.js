@@ -211,6 +211,7 @@ function snapshotMatch(m) {
   if (!m) return null;
   return {
     bankedTawan: m.bankedTawan, pendingTakan: m.pendingTakan,
+    pendingPenalty: m.pendingPenalty, // up143: «13»-penalty share of the pending stars (never netted by takans)
     roundNo: m.roundNo, history: m.history, finished: m.finished,
     winner: m.winner, loser: m.loser, botSeats: m.botSeats,
     round: snapshotRound(m.round),
@@ -222,6 +223,7 @@ function reviveMatch(snap, emit) {
   m.rng = Math.random;
   m.bankedTawan = snap.bankedTawan;
   m.pendingTakan = snap.pendingTakan;
+  m.pendingPenalty = snap.pendingPenalty || [0, 0]; // up143: legacy snapshots lack it — their pending stars all count as takan stars
   m.roundNo = snap.roundNo;
   m.history = snap.history;
   m.finished = snap.finished;

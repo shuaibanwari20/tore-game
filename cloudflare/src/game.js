@@ -95,7 +95,9 @@ function tawanOf(cards) {
  * PENDING claim on the other team's BANK, executed by Match (تکان
  * معلق — see Match.onRoundFinished). In a FULL round the two teams'
  * card tawan sums to exactly 30; a round ended early by a «۱۳»
- * declaration (up46) banks only the tawan captured so far. The FINAL round tawan IS the card tawan —
+ * declaration (up46) adds the unplayed cards' tawan to the DECLARING
+ * team (up142), so every tawan card is accounted for there too (bar
+ * the declaration lead itself, which leaves play uncaptured). The FINAL round tawan IS the card tawan —
  * nothing rewrites it (the old >21→30 "bump" is gone; the tens-banding
  * in bankAmount now happens at BANK time, in Match).
  * There are NO match points (removed at the user's explicit order,
@@ -213,7 +215,8 @@ class Round {
     // is counted in the OTHER THREE hands (partner included): 0 →
     // CLEAN, nothing created; N > 0 → N pending claims AGAINST the
     // declaring team (Match level, no cancellation). Earlier captured
-    // tawan banks normally; the unplayed remainder is discarded.
+    // tawan banks normally; the unplayed remainder's TAWAN goes to
+    // the DECLARING team (up142 — see finish()).
     if (this.trick.length === 0 && this.armed13) {
       this.armed13 = false;
       const suit = suitOf(card);
@@ -290,10 +293,32 @@ class Round {
 
   finish() {
     const cardTawan = [tawanOf(this.captured[0]), tawanOf(this.captured[1])];
-    const qsTeam = this.captured[0].includes('QS') ? 0 : 1;
+    let qsTeam = this.captured[0].includes('QS') ? 0 : 1;
+    // up142 — LEFTOVER-TAWAN LAW (owner order 2026-12-03): when a «13»
+    // ended the round, the tawan still sitting in the UNPLAYED cards
+    // (all four hands — the declarer's lead card is already out of his
+    // hand and forms no trick, so it is NOT counted) is added to the
+    // DECLARING team's card tawan, so a «13» round's cardTawan again
+    // accounts for every tawan card except the declaration lead
+    // itself (it forms no trick and leaves play uncaptured), and the
+    // banding in Match sees the real totals. If Q♠ sits among the leftovers, its tawan landed on the
+    // declaring team, so that team counts as the Q♠ team for the
+    // 15–15 bank boost.
+    let leftoverTawan = 0;
+    let leftoverCards = 0;
+    if (this.thirteen) {
+      const rest = [];
+      for (const h of this.hands) rest.push(...h);
+      leftoverCards = rest.length;
+      leftoverTawan = tawanOf(rest);
+      if (leftoverTawan > 0) cardTawan[this.thirteen.team] += leftoverTawan;
+      if (rest.includes('QS')) qsTeam = this.thirteen.team;
+    }
     const s = scoreRound(cardTawan);
     this.result = {
-      cardTawan,                                  // tawan from captured cards (sums to 30 in a full round; less when a «13» ended it early — the unplayed remainder is discarded)
+      cardTawan,                                  // tawan per team: captured cards + (on a «13») the leftover tawan for the declaring team — sums to 30 minus the declaration lead's own tawan
+      leftoverTawan,                              // up142: tawan from the unplayed cards given to the declaring team (0 unless a «13» ended the round)
+      leftoverCards,                              // up142: how many cards were still unplayed when the round ended (0 in a full round)
       thirteen: this.thirteen ? { ...this.thirteen } : null, // up46: the resolved «13», or null
       takanCount: this.takanCount.slice(),        // تکان count per team this round (claims only — no round tawan)
       takanBy: [this.takanBy[0].slice(), this.takanBy[1].slice()], // seats that gave the takans
@@ -319,6 +344,7 @@ class Match {
     this.rng = rng;
     this.bankedTawan = [0, 0];   // match-long tawan bank: each round's final tawan banks by the ten-bands (see bankAmount)
     this.pendingTakan = [0, 0];  // تکان معلق: pending claims per team — each claim takes TAKAN_CLAIM_AMOUNT from the OTHER team's bank once it reaches TAKAN_CLAIM_MIN_BANK
+    this.pendingPenalty = [0, 0]; // up143: of pendingTakan[t], how many are «13»-PENALTY stars — those NEVER pay off against takans (pinned up46 rule); the rest are takan stars, which a later opposing takan pays off one-for-one
     this.botSeats = [false, false, false, false]; // seats held by bots — hosts set this; copied into every new Round (BOT NO-TAKAN LAW)
     this.roundNo = 0;
     this.history = [];   // per-round: {roundNo, cardTawan, thirteen, thirteenPenalty, takanCount, takanBy, tawan, banked, qsTieBoost, takanCancelled, claimsCreated, claimsExecuted, pendingTakan, bankedTawan, qsTeam}
@@ -364,7 +390,10 @@ class Match {
     // takan from each team annihilate each other with no accounting, so
     // a team only creates claims for its SURPLUS takans:
     // claimsCreated[t] = max(0, takanCount[t] − takanCount[1−t]).
-    // (Equal counts → no claims.) Then — AFTER this
+    // (Equal counts → no claims.) up143: the surplus then pays off
+    // the OTHER team's outstanding pending TAKAN stars one-for-one
+    // (their «13»-penalty stars are exempt); only the rest is added
+    // as new claims. Then — AFTER this
     // round's banking — pending claims execute: while a team holds
     // claims and the VICTIM's banked tawan is ≥ TAKAN_CLAIM_MIN_BANK,
     // one claim moves exactly TAKAN_CLAIM_AMOUNT from the victim's bank
@@ -378,6 +407,25 @@ class Match {
       r.takanCount[0] - takanCancelled,
       r.takanCount[1] - takanCancelled,
     ];
+    // up143 — TAKAN PAYS TAKAN, ACROSS ROUNDS TOO (owner order
+    // 2026-12-03: «تکان تیم مقابل با تکان ما ادا میشه»): a team's
+    // SURPLUS takans first pay off the OTHER team's outstanding
+    // pending TAKAN stars (earned in earlier rounds, not yet
+    // executed) one-for-one; only what remains becomes a new pending
+    // claim. The other team's «13»-PENALTY stars are NOT payable
+    // this way (a penalty never cancels against takans — up46), so
+    // only (pendingTakan − pendingPenalty) of theirs can be paid.
+    const claimsNetted = [0, 0];
+    for (const t of [0, 1]) {
+      if (!claimsCreated[t]) continue;
+      const o = 1 - t;
+      const payable = Math.max(0, (this.pendingTakan[o] || 0) - (this.pendingPenalty[o] || 0));
+      claimsNetted[t] = Math.min(claimsCreated[t], payable);
+      if (claimsNetted[t] > 0) {
+        this.pendingTakan[o] -= claimsNetted[t];
+        claimsCreated[t] -= claimsNetted[t];
+      }
+    }
     this.pendingTakan[0] += claimsCreated[0];
     this.pendingTakan[1] += claimsCreated[1];
 
@@ -390,6 +438,7 @@ class Match {
     if (r.thirteen && r.thirteen.count > 0) {
       thirteenPenalty = r.thirteen.count;
       this.pendingTakan[r.thirteen.team] += thirteenPenalty;
+      this.pendingPenalty[r.thirteen.team] += thirteenPenalty; // up143: tracked apart — never paid off by takans
     }
     const claimsExecuted = [0, 0];
     for (const t of [0, 1]) {
@@ -399,12 +448,14 @@ class Match {
         this.bankedTawan[victim] -= TAKAN_CLAIM_AMOUNT;
         this.bankedTawan[t] += TAKAN_CLAIM_AMOUNT;
         this.pendingTakan[t]--;
+        if (this.pendingPenalty[t] > 0) this.pendingPenalty[t]--; // up143: penalty stars execute first, so takan stars stay in the pool where a later opposing takan can pay them off
         claimsExecuted[t]++;
       }
     }
 
     this.history.push({
       roundNo: this.roundNo, cardTawan: r.cardTawan.slice(),
+      leftoverTawan: r.leftoverTawan || 0, // up142: unplayed cards' tawan given to the declaring team on a «13» (0 otherwise)
       thirteen: r.thirteen ? { ...r.thirteen } : null, // up46: the resolved «13», or null
       thirteenPenalty,                                 // up46: penalty claims a wrong «13» put on the declaring team itself (0 when clean/none)
       takanCount: r.takanCount.slice(),
@@ -412,8 +463,10 @@ class Match {
       tawan: r.tawan.slice(), banked: banked.slice(),
       qsTieBoost,                                     // team that got the 15–15 Q♠ bank boost, or -1
       takanCancelled,                                 // takans annihilated pairwise this round (تکان با تکان ادا شد)
+      claimsNetted,                                   // up143: of the OTHER team's pending takan stars, how many this team's surplus takans paid off
       claimsCreated, claimsExecuted,
       pendingTakan: this.pendingTakan.slice(),
+      pendingPenalty: this.pendingPenalty.slice(),    // up143: pending stars that are «13»-penalty stars (never netted)
       bankedTawan: this.bankedTawan.slice(), qsTeam: r.qsTeam,
     });
     // Match end (user rule) — checked AFTER the pending executions
